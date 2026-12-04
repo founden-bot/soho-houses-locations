@@ -1,0 +1,29 @@
+name,slug,city,country,bedrooms,non_member_booking_rule,closest_hotel,closest_hotel_distance,url
+Soho House Mumbai,soho-house-mumbai,Mumbai,India,38,public,JW Marriott Mumbai Juhu,21 min walk,https://sohomap.cc/houses/soho-house-mumbai
+Soho House Tokyo,soho-house-tokyo,Tokyo,Japan,42,friends,The Aoyama Grand Hotel,9 min walk,https://sohomap.cc/houses/soho-house-tokyo
+Soho House Amsterdam,soho-house-amsterdam,Amsterdam,Netherlands,79,yes,"The Hoxton, Amsterdam",2 min walk,https://sohomap.cc/houses/soho-house-amsterdam
+Soho House Barcelona,soho-house-barcelona,Barcelona,Spain,56,yes,Hotel Medinaceli,1 min walk,https://sohomap.cc/houses/soho-house-barcelona
+Soho House Berlin,soho-house-berlin,Berlin,Germany,89,yes,Casa Camper Berlin,13 min walk,https://sohomap.cc/houses/soho-house-berlin
+Little Beach House Barcelona,little-beach-house-barcelona,Garraf,Spain,17,friends,MiM Sitges,8.7 km away,https://sohomap.cc/houses/little-beach-house-barcelona
+Soho House Istanbul,soho-house-istanbul,Istanbul,Turkey,87,yes,Soho House Istanbul,at the House itself,https://sohomap.cc/houses/soho-house-istanbul
+Soho Roc House,soho-roc-house,Mykonos,Greece,44,public,Aelo Mykonos Hotel,9 min walk,https://sohomap.cc/houses/soho-roc-house
+Soho House Paris,soho-house-paris,Paris,France,,unstated,Grand Pigalle Experimental,7 min walk,https://sohomap.cc/houses/soho-house-paris
+Soho House Rome,soho-house-rome,Rome,Italy,69,yes,Ateneo Garden Palace,6 min walk,https://sohomap.cc/houses/soho-house-rome
+Soho Farmhouse Ibiza,soho-farmhouse-ibiza,"Santa Gertrudis de Fruitera, Ibiza",Spain,14 and two villas,members,Gatzara Suites Santa Gertrudis,5 min walk,https://sohomap.cc/houses/soho-farmhouse-ibiza
+"Soho House Tel Aviv, Jaffa",soho-house-tel-aviv-jaffa,Tel Aviv-Jaffa,Israel,24,yes,Soho House Tel Aviv,at the House itself,https://sohomap.cc/houses/soho-house-tel-aviv-jaffa
+Soho Beach House Canouan,soho-beach-house-canouan,Canouan,Saint Vincent and the Grenadines,40,public,Soho Beach House Canouan,at the House itself,https://sohomap.cc/houses/soho-beach-house-canouan
+Soho House São Paulo,soho-house-sao-paulo,São Paulo,Brazil,32,public,Tivoli Mofarrej,7 min walk,https://sohomap.cc/houses/soho-house-sao-paulo
+Soho House Austin,soho-house-austin,Austin,United States,46,public,Hotel San Jose,8 min walk,https://sohomap.cc/houses/soho-house-austin
+Soho House Chicago,soho-house-chicago,Chicago,United States,40,public,"The Hoxton, Chicago",4 min walk,https://sohomap.cc/houses/soho-house-chicago
+Soho Warehouse,soho-warehouse,Los Angeles,United States,48,public,kodō hotel,5 min walk,https://sohomap.cc/houses/soho-warehouse
+Soho House Mexico City,soho-house-mexico-city,Mexico City,Mexico,4,friends,Hotel Carlota,16 min walk,https://sohomap.cc/houses/soho-house-mexico-city
+Soho Beach House Miami,soho-beach-house-miami,Miami Beach,United States,50,friends-added,Eden Roc Miami Beach,7 min walk,https://sohomap.cc/houses/soho-beach-house-miami
+Soho House Nashville,soho-house-nashville,Nashville,United States,47,public,Memoir Wedgewood Houston,6 min walk,https://sohomap.cc/houses/soho-house-nashville
+Soho House New York,soho-house-new-york,New York,United States,44,public,Gansevoort Meatpacking,2 min walk,https://sohomap.cc/houses/soho-house-new-york
+Soho House Holloway,soho-house-holloway,West Hollywood,United States,,public,The Sun Rose West Hollywood,8 min walk,https://sohomap.cc/houses/soho-house-holloway
+Babington House,babington-house,Frome,United Kingdom,33,public,The George Inn & Plaine,5.3 miles away,https://sohomap.cc/houses/babington-house
+Soho Farmhouse,soho-farmhouse,"Great Tew, Oxfordshire",United Kingdom,114 bedrooms and cabins,yes,The Falkland Arms,1.5 miles away,https://sohomap.cc/houses/soho-farmhouse
+Shoreditch House,shoreditch-house,London,United Kingdom,26,unstated,Redchurch Townhouse,3 min walk,https://sohomap.cc/houses/shoreditch-house
+White City House,white-city-house,London,United Kingdom,,friends,Dorsett Shepherds Bush,11 min walk,https://sohomap.cc/houses/white-city-house
+High Road House,high-road-house,London,United Kingdom,14,friends-added,Spark by Hilton London Chiswick,5 min walk,https://sohomap.cc/houses/high-road-house
+Soho House Manchester,soho-house-manchester,Manchester,United Kingdom,22,members,"The Rex, formerly Hotel Gotham",15 min walk,https://sohomap.cc/houses/soho-house-manchester
