@@ -1,0 +1,59 @@
+name,slug,status,city,country,region,lat,lng,opened,closest_hotel,closest_hotel_distance,url
+Soho House Bangkok,soho-house-bangkok,open,Bangkok,Thailand,Asia Pacific,13.7404,100.567,2023,Public House,5 min walk,https://sohomap.cc/houses/soho-house-bangkok
+Soho House Hong Kong,soho-house-hong-kong,open,Hong Kong,China,Asia Pacific,22.2868,114.1475,2019,The Jervois,6 min walk,https://sohomap.cc/houses/soho-house-hong-kong
+Soho House Mumbai,soho-house-mumbai,open,Mumbai,India,Asia Pacific,19.09016,72.82729,2018,JW Marriott Mumbai Juhu,21 min walk,https://sohomap.cc/houses/soho-house-mumbai
+Soho House Tokyo,soho-house-tokyo,open,Tokyo,Japan,Asia Pacific,35.6647,139.7155,2026,The Aoyama Grand Hotel,9 min walk,https://sohomap.cc/houses/soho-house-tokyo
+Soho House Amsterdam,soho-house-amsterdam,open,Amsterdam,Netherlands,Europe & Middle East,52.37205,4.8892,2018,"The Hoxton, Amsterdam",2 min walk,https://sohomap.cc/houses/soho-house-amsterdam
+Soho House Barcelona,soho-house-barcelona,open,Barcelona,Spain,Europe & Middle East,41.3782,2.1793,2016,Hotel Medinaceli,1 min walk,https://sohomap.cc/houses/soho-house-barcelona
+Barcelona Pool House,barcelona-pool-house,open,Barcelona,Spain,Europe & Middle East,41.41256,2.13509,2025,Mirlo Barcelona,2 min walk,https://sohomap.cc/houses/barcelona-pool-house
+Soho House Berlin,soho-house-berlin,open,Berlin,Germany,Europe & Middle East,52.5276,13.41547,2010,Casa Camper Berlin,13 min walk,https://sohomap.cc/houses/soho-house-berlin
+Soho House Copenhagen,soho-house-copenhagen,open,Copenhagen,Denmark,Europe & Middle East,55.6778,12.59192,2022,Copenhagen Strand,2 min walk,https://sohomap.cc/houses/soho-house-copenhagen
+Little Beach House Barcelona,little-beach-house-barcelona,open,Garraf,Spain,Europe & Middle East,41.2547,1.9045,2018,MiM Sitges,8.7 km away,https://sohomap.cc/houses/little-beach-house-barcelona
+Soho House Istanbul,soho-house-istanbul,open,Istanbul,Turkey,Europe & Middle East,41.03029,28.97312,2015,Soho House Istanbul,at the House itself,https://sohomap.cc/houses/soho-house-istanbul
+Soho Roc House,soho-roc-house,open,Mykonos,Greece,Europe & Middle East,37.4084,25.3524,2020,Aelo Mykonos Hotel,9 min walk,https://sohomap.cc/houses/soho-roc-house
+Soho House Paris,soho-house-paris,open,Paris,France,Europe & Middle East,48.87971,2.33245,2021,Grand Pigalle Experimental,7 min walk,https://sohomap.cc/houses/soho-house-paris
+Soho House Rome,soho-house-rome,open,Rome,Italy,Europe & Middle East,41.90045,12.51446,2021,Ateneo Garden Palace,6 min walk,https://sohomap.cc/houses/soho-house-rome
+Soho Farmhouse Ibiza,soho-farmhouse-ibiza,open,"Santa Gertrudis de Fruitera, Ibiza",Spain,Europe & Middle East,38.9989,1.4258,2025,Gatzara Suites Santa Gertrudis,5 min walk,https://sohomap.cc/houses/soho-farmhouse-ibiza
+Soho House Stockholm,soho-house-stockholm,open,Stockholm,Sweden,Europe & Middle East,59.33667,18.0775,2022,Villa Dagmar,2 min walk,https://sohomap.cc/houses/soho-house-stockholm
+"Soho House Tel Aviv, Jaffa",soho-house-tel-aviv-jaffa,open,Tel Aviv-Jaffa,Israel,Europe & Middle East,32.0538,34.7527,2021,Soho House Tel Aviv,at the House itself,https://sohomap.cc/houses/soho-house-tel-aviv-jaffa
+Soho Beach House Canouan,soho-beach-house-canouan,open,Canouan,Saint Vincent and the Grenadines,Latin America & Caribbean,12.70484,-61.32708,2021,Soho Beach House Canouan,at the House itself,https://sohomap.cc/houses/soho-beach-house-canouan
+Soho House São Paulo,soho-house-sao-paulo,open,São Paulo,Brazil,Latin America & Caribbean,-23.56083,-46.65306,2024,Tivoli Mofarrej,7 min walk,https://sohomap.cc/houses/soho-house-sao-paulo
+Soho House Austin,soho-house-austin,open,Austin,United States,North America,30.2545,-97.7477,2021,Hotel San Jose,8 min walk,https://sohomap.cc/houses/soho-house-austin
+DUMBO House,dumbo-house,open,Brooklyn,United States,North America,40.7033,-73.9886,2018,1 Hotel Brooklyn Bridge,10 min walk,https://sohomap.cc/houses/dumbo-house
+Soho House Chicago,soho-house-chicago,open,Chicago,United States,North America,41.88387,-87.64838,2014,"The Hoxton, Chicago",4 min walk,https://sohomap.cc/houses/soho-house-chicago
+Soho House West Hollywood,soho-house-west-hollywood,open,Los Angeles,United States,North America,34.0898,-118.3926,2010,The West Hollywood EDITION,5 min walk,https://sohomap.cc/houses/soho-house-west-hollywood
+Soho Warehouse,soho-warehouse,open,Los Angeles,United States,North America,34.0314,-118.2297,2019,kodō hotel,5 min walk,https://sohomap.cc/houses/soho-warehouse
+Little Beach House Malibu,little-beach-house-malibu,open,Malibu,United States,North America,34.0388,-118.6693,2016,Malibu Beach Inn,8 min walk,https://sohomap.cc/houses/little-beach-house-malibu
+Soho House Mexico City,soho-house-mexico-city,open,Mexico City,Mexico,North America,19.4312,-99.1538,2023,Hotel Carlota,16 min walk,https://sohomap.cc/houses/soho-house-mexico-city
+Miami Pool House,miami-pool-house,open,Miami,United States,North America,25.8016,-80.1925,2022,Mia Wynwood,8 min walk,https://sohomap.cc/houses/miami-pool-house
+Soho Beach House Miami,soho-beach-house-miami,open,Miami Beach,United States,North America,25.81588,-80.1223,2010,Eden Roc Miami Beach,7 min walk,https://sohomap.cc/houses/soho-beach-house-miami
+Soho House Nashville,soho-house-nashville,open,Nashville,United States,North America,36.14326,-86.76921,2022,Memoir Wedgewood Houston,6 min walk,https://sohomap.cc/houses/soho-house-nashville
+Soho House New York,soho-house-new-york,open,New York,United States,North America,40.74064,-74.00592,2003,Gansevoort Meatpacking,2 min walk,https://sohomap.cc/houses/soho-house-new-york
+Ludlow House,ludlow-house,open,New York,United States,North America,40.7211,-73.9874,2016,The Ludlow Hotel,2 min walk,https://sohomap.cc/houses/ludlow-house
+Soho House Portland,soho-house-portland,open,Portland,United States,North America,45.521,-122.65515,2024,Jupiter Hotel,4 min walk,https://sohomap.cc/houses/soho-house-portland
+Soho House Toronto,soho-house-toronto,open,Toronto,Canada,North America,43.6489,-79.3864,2012,One King West,11 min walk,https://sohomap.cc/houses/soho-house-toronto
+Soho House Holloway,soho-house-holloway,open,West Hollywood,United States,North America,34.09078,-118.37546,2022,The Sun Rose West Hollywood,8 min walk,https://sohomap.cc/houses/soho-house-holloway
+Brighton Beach House,brighton-beach-house,open,Brighton,United Kingdom,UK & Ireland,50.8196,-0.1353,2022,Drakes Hotel,5 min walk,https://sohomap.cc/houses/brighton-beach-house
+Babington House,babington-house,open,Frome,United Kingdom,UK & Ireland,51.25797,-2.42508,1998,The George Inn & Plaine,5.3 miles away,https://sohomap.cc/houses/babington-house
+Soho Farmhouse,soho-farmhouse,open,"Great Tew, Oxfordshire",United Kingdom,UK & Ireland,51.93916,-1.42251,2015,The Falkland Arms,1.5 miles away,https://sohomap.cc/houses/soho-farmhouse
+Soho House 40 Greek Street,soho-house-40-greek-street,open,London,United Kingdom,UK & Ireland,51.5133,-0.1306,1995,Hazlitt's Hotel,3 min walk,https://sohomap.cc/houses/soho-house-40-greek-street
+Shoreditch House,shoreditch-house,open,London,United Kingdom,UK & Ireland,51.52374,-0.07642,2007,Redchurch Townhouse,3 min walk,https://sohomap.cc/houses/shoreditch-house
+Soho House 76 Dean Street,soho-house-76-dean-street,open,London,United Kingdom,UK & Ireland,51.5139,-0.13299,2015,The Soho Hotel,1 min walk,https://sohomap.cc/houses/soho-house-76-dean-street
+White City House,white-city-house,open,London,United Kingdom,UK & Ireland,51.5099,-0.2263,2017,Dorsett Shepherds Bush,11 min walk,https://sohomap.cc/houses/white-city-house
+180 House,180-house,open,London,United Kingdom,UK & Ireland,51.5125,-0.1149,2021,One Aldwych,6 min walk,https://sohomap.cc/houses/180-house
+Electric House,electric-house,open,London,United Kingdom,UK & Ireland,51.5155,-0.205,2001,The Portobello Hotel,6 min walk,https://sohomap.cc/houses/electric-house
+High Road House,high-road-house,open,London,United Kingdom,UK & Ireland,51.4929,-0.2547,2006,Spark by Hilton London Chiswick,5 min walk,https://sohomap.cc/houses/high-road-house
+Little House Mayfair,little-house-mayfair,open,London,United Kingdom,UK & Ireland,51.5071,-0.1469,2012,The Washington Mayfair Hotel,1 min walk,https://sohomap.cc/houses/little-house-mayfair
+Little House Balham,little-house-balham,open,London,United Kingdom,UK & Ireland,51.4447,-0.1508,2022,The Bedford Balham,4 min walk,https://sohomap.cc/houses/little-house-balham
+Soho Mews House,soho-mews-house,open,London,United Kingdom,UK & Ireland,51.5126,-0.1457,2024,Brown's Hotel,8 min walk,https://sohomap.cc/houses/soho-mews-house
+Soho House Manchester,soho-house-manchester,open,Manchester,United Kingdom,UK & Ireland,53.47888,-2.25581,2025,"The Rex, formerly Hotel Gotham",15 min walk,https://sohomap.cc/houses/soho-house-manchester
+River House,river-house,open,Windsor,United Kingdom,UK & Ireland,51.49,-0.6725,2024,Oakley Court,1 min walk,https://sohomap.cc/houses/river-house
+Soho House Madrid,soho-house-madrid,announced,Madrid,Spain,Europe & Middle East,40.4244,-3.6948,,Hotel Orfila,6 min walk,https://sohomap.cc/houses/soho-house-madrid
+Soho House Milan,soho-house-milan,announced,Milan,Italy,Europe & Middle East,45.4659,9.2017,2028,Château Monfort,9 min walk,https://sohomap.cc/houses/soho-house-milan
+Soho House Los Cabos,soho-house-los-cabos,announced,Los Cabos,Mexico,North America,22.9047,-109.8255,,Esperanza,2.8 km away,https://sohomap.cc/houses/soho-house-los-cabos
+Soho House Venice Beach,soho-house-venice-beach,announced,Los Angeles,United States,North America,33.9915,-118.4695,2027,Hotel Erwin Venice Beach,10 min walk,https://sohomap.cc/houses/soho-house-venice-beach
+Soho House NoMad,soho-house-nomad,announced,New York,United States,North America,40.7459,-73.9887,2028,The Ned NoMad,in the same building,https://sohomap.cc/houses/soho-house-nomad
+Soho Farmhouse Hudson Valley,soho-farmhouse-hudson-valley,announced,Rhinebeck,United States,North America,41.918,-73.915,,Mirbeau Inn & Spa,14 min walk,https://sohomap.cc/houses/soho-farmhouse-hudson-valley
+Soho Desert House Palm Springs,soho-desert-house-palm-springs,announced,Palm Springs,United States,North America,33.8228,-116.5513,2027,Korakia Pensione,5 min walk,https://sohomap.cc/houses/soho-desert-house-palm-springs
+Soho Ranch House Sonoma,soho-ranch-house-sonoma,announced,Kenwood,United States,North America,38.413,-122.546,2027,Kenwood Inn & Spa,20 min walk,https://sohomap.cc/houses/soho-ranch-house-sonoma
+Soho House Sydney,soho-house-sydney,announced,Sydney,Australia,Asia Pacific,-33.8787,151.2154,2028,Medusa Hotel Sydney,7 min walk,https://sohomap.cc/houses/soho-house-sydney
