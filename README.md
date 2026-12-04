@@ -24,6 +24,10 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 - [Soho House Christmas & Festive City Breaks (2026)](https://sohomap.cc/blog/soho-house-christmas-and-winter-city-breaks)
 - [Soho House Winter Sun & New Year's Breaks](https://sohomap.cc/blog/soho-house-winter-sun-and-new-years-breaks)
 - [Private Members' Clubs & Soho House Alternatives by City](https://sohomap.cc/clubs)
+- [All Soho House Guides & Travel Directory](https://sohomap.cc/blog)
+- [Soho Houses in London (Map & Closest Hotels)](https://sohomap.cc/cities/london) · [London Club Alternatives](https://sohomap.cc/soho-house-alternatives/london)
+- [Soho Houses in New York (Map & Closest Hotels)](https://sohomap.cc/cities/new-york) · [New York Club Alternatives](https://sohomap.cc/soho-house-alternatives/new-york)
+- [Soho Houses in Los Angeles](https://sohomap.cc/cities/los-angeles) · [Barcelona](https://sohomap.cc/cities/barcelona) · [Miami](https://sohomap.cc/cities/miami)
 
 ## All 58 Locations
 
