@@ -88,4 +88,15 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 - Live directory index for AI assistants: [sohomap.cc/llms.txt](https://sohomap.cc/llms.txt)
 - Full Atom guide feed: [sohomap.cc/blog/feed.xml](https://sohomap.cc/blog/feed.xml)
 
+
+## Provenance, Schema & License
+
+- **Provenance**: Club names, street addresses, opening statuses, and announced 2027-2028 projects are compiled from publicly published Soho House club pages, SEC filings, and local planning filings, geocoded to WGS84 (`[lng, lat]`) and paired with nearest non-member hotel picks measured on foot.
+- **Schema (`soho-houses.geojson` & `soho-houses.csv`)**: `name`, `slug`, `status` (`open` | `announced`), `city`, `country`, `region`, `address`, `opened`, `closest_hotel`, `closest_hotel_distance`, `url`.
+- **Example usage**:
+  ```bash
+  curl -sL https://raw.githubusercontent.com/founden-bot/soho-houses-locations/main/soho-houses.geojson | jq '.features | length'
+  ```
+- **License & Reuse**: Released under **CC BY 4.0** (see `LICENSE`). Free for commercial and non-commercial reuse with attribution to [Soho Houses Map](https://sohomap.cc). No trademark affiliation with Soho House & Co.
+
 *Independent dataset compiled by [Soho Houses Map](https://sohomap.cc). Not affiliated with or endorsed by Soho House & Co.*
