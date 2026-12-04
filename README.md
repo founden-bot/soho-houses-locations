@@ -10,6 +10,8 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 - `soho-houses.csv`: Flat CSV table for spreadsheets, QGIS, Google My Maps, or trip-planning workflows.
 - `soho-houses-membership-prices-2026.csv`: Verified 2026 Local House, Every House, and joining fees by club (read from Soho House's pricing calculator).
 - `soho-houses-bedrooms-2026.csv`: All 28 Soho Houses with overnight bedrooms, room counts, non-member booking rules, and nearest bookable hotel.
+- `private-members-clubs-alternatives.csv`: 49 private members' clubs worldwide compared against Soho House across 10 major cities.
+- `cities-without-houses-prices-2026.csv`: Cities Without Houses annual and Under-27 membership pricing and nearest open club.
 
 ## Key Guides on Soho Houses Map
 
