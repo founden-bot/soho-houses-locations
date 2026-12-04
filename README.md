@@ -8,6 +8,8 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 
 - `soho-houses.geojson`: RFC 7946 GeoJSON `FeatureCollection` of all 58 clubs with WGS84 coordinates, region, opening status, closest non-member hotel, and canonical map links.
 - `soho-houses.csv`: Flat CSV table for spreadsheets, QGIS, Google My Maps, or trip-planning workflows.
+- `soho-houses-membership-prices-2026.csv`: Verified 2026 Local House, Every House, and joining fees by club (read from Soho House's pricing calculator).
+- `soho-houses-bedrooms-2026.csv`: All 28 Soho Houses with overnight bedrooms, room counts, non-member booking rules, and nearest bookable hotel.
 
 ## Key Guides on Soho Houses Map
 
