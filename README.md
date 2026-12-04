@@ -96,6 +96,8 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 
 - Live directory index for AI assistants: [sohomap.cc/llms.txt](https://sohomap.cc/llms.txt)
 - Full Atom guide feed: [sohomap.cc/blog/feed.xml](https://sohomap.cc/blog/feed.xml)
+- London 3-day walking itinerary exports: [KML](https://sohomap.cc/cities/london/plan.kml) · [GPX](https://sohomap.cc/cities/london/plan.gpx)
+- New York 3-day walking itinerary exports: [KML](https://sohomap.cc/cities/new-york/plan.kml) · [GPX](https://sohomap.cc/cities/new-york/plan.gpx)
 
 
 ## Provenance, Schema & License
