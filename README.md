@@ -25,7 +25,7 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 - [Soho House Winter Sun & New Year's Breaks](https://sohomap.cc/blog/soho-house-winter-sun-and-new-years-breaks)
 - [Soho House New Year's Eve 2026 & January City Breaks](https://sohomap.cc/blog/soho-house-new-years-eve-2026-and-january-stays)
 - [Soho Beach House Miami & Miami Pool House Winter Guide (2026-2027)](https://sohomap.cc/blog/soho-house-miami-beach-art-basel-and-winter-guide)
-- [Soho House London Winter & New Year's Guide (2026-2027)](https://sohomap.cc/blog/soho-house-london-christmas-and-new-year-hotels)
+- [Soho House London Winter & New Year's Guide (2026-2027)](https://sohomap.cc/blog/soho-house-london-christmas-and-new-year-hotels) · [NYC Winter & NYE Hotels](https://sohomap.cc/blog/soho-house-new-york-christmas-and-new-year-hotels) · [Mexico City & Austin Winter Hotels](https://sohomap.cc/blog/soho-house-mexico-city-and-austin-winter-hotels)
 - [Soho House Europe Winter & Q1 City Breaks (2027)](https://sohomap.cc/blog/soho-house-europe-winter-city-breaks-madrid-milan-barcelona-rome)
 - [All 89 Soho House Guides & Hotel Comparisons](https://sohomap.cc/blog)
 - [Full Machine-Readable Reference (llms-full.txt)](https://sohomap.cc/llms-full.txt)
