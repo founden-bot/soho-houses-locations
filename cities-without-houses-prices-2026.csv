@@ -1,0 +1,51 @@
+city,country,region,cwh_annual,cwh_under27,nearest_open_house,distance,url
+Atlanta,United States,North America,,"$2,475",Soho House Nashville,NaN km,https://sohomap.cc/soho-house-cities
+Detroit,United States,North America,,"$2,475",Soho House Toronto,NaN km,https://sohomap.cc/soho-house-cities
+San Francisco,United States,North America,,"$2,475",Little Beach House Malibu,NaN km,https://sohomap.cc/soho-house-cities
+"Washington, DC",United States,North America,,"$2,475",DUMBO House,NaN km,https://sohomap.cc/soho-house-cities
+Boston,United States,North America,,"$2,150",Soho House New York,NaN km,https://sohomap.cc/soho-house-cities
+Seattle,United States,North America,,"$2,150",Soho House Portland,NaN km,https://sohomap.cc/soho-house-cities
+Denver,United States,North America,,"$2,150",Soho House Austin,NaN km,https://sohomap.cc/soho-house-cities
+Philadelphia,United States,North America,,"$2,150",DUMBO House,NaN km,https://sohomap.cc/soho-house-cities
+Singapore,Singapore,Asia and Australia,,"$2,150",Soho House Bangkok,NaN km,https://sohomap.cc/soho-house-cities
+Seoul,South Korea,Asia and Australia,,"$2,150",Soho House Tokyo,NaN km,https://sohomap.cc/soho-house-cities
+Shanghai,China,Asia and Australia,,"$2,150",Soho House Hong Kong,NaN km,https://sohomap.cc/soho-house-cities
+Bali,Indonesia,Asia and Australia,,"$2,150",Soho House Bangkok,NaN km,https://sohomap.cc/soho-house-cities
+Kyoto,Japan,Asia and Australia,,"$2,150",Soho House Tokyo,NaN km,https://sohomap.cc/soho-house-cities
+Bogotá,Colombia,Latin America,,"$1,500",Soho Beach House Canouan,NaN km,https://sohomap.cc/soho-house-cities
+Buenos Aires,Argentina,Latin America,,"$1,500",Soho House São Paulo,NaN km,https://sohomap.cc/soho-house-cities
+Lima,Peru,Latin America,,"$1,500",Soho Beach House Canouan,NaN km,https://sohomap.cc/soho-house-cities
+Santiago,Chile,Latin America,,"$1,500",Soho House São Paulo,NaN km,https://sohomap.cc/soho-house-cities
+Cartagena,Colombia,Latin America,,"$1,500",Soho Beach House Canouan,NaN km,https://sohomap.cc/soho-house-cities
+Montevideo,Uruguay,Latin America,,"$1,500",Soho House São Paulo,NaN km,https://sohomap.cc/soho-house-cities
+Dubai,United Arab Emirates,Middle East and Africa,,"€1,620",Soho House Mumbai,NaN km,https://sohomap.cc/soho-house-cities
+Dublin,Ireland,UK and Ireland,,"€1,620",Soho House Manchester,NaN km,https://sohomap.cc/soho-house-cities
+Lisbon,Portugal,Europe,,"€1,620",Soho Farmhouse Ibiza,NaN km,https://sohomap.cc/soho-house-cities
+Zurich,Switzerland,Europe,,"€1,620",Soho House Paris,NaN km,https://sohomap.cc/soho-house-cities
+Athens,Greece,Europe,,"€1,350",Soho Roc House,NaN km,https://sohomap.cc/soho-house-cities
+Brussels,Belgium,Europe,,"€1,350",Soho House Amsterdam,NaN km,https://sohomap.cc/soho-house-cities
+Munich,Germany,Europe,,"€1,350",Soho House Berlin,NaN km,https://sohomap.cc/soho-house-cities
+Oslo,Norway,Europe,,"€1,350",Soho House Stockholm,NaN km,https://sohomap.cc/soho-house-cities
+Vienna,Austria,Europe,,"€1,350",Soho House Berlin,NaN km,https://sohomap.cc/soho-house-cities
+Warsaw,Poland,Europe,,"€1,350",Soho House Berlin,NaN km,https://sohomap.cc/soho-house-cities
+Cape Town,South Africa,Middle East and Africa,,"€1,350",Soho House São Paulo,NaN km,https://sohomap.cc/soho-house-cities
+Lagos,Nigeria,Middle East and Africa,,"€1,350",Soho Farmhouse Ibiza,NaN km,https://sohomap.cc/soho-house-cities
+Nairobi,Kenya,Middle East and Africa,,"€1,350","Soho House Tel Aviv, Jaffa",NaN km,https://sohomap.cc/soho-house-cities
+Birmingham,United Kingdom,UK and Ireland,,"£1,620",Soho Farmhouse,NaN km,https://sohomap.cc/soho-house-cities
+Edinburgh,United Kingdom,UK and Ireland,,"£1,620",Soho House Manchester,NaN km,https://sohomap.cc/soho-house-cities
+Glasgow,United Kingdom,UK and Ireland,,"£1,620",Soho House Manchester,NaN km,https://sohomap.cc/soho-house-cities
+Bristol,United Kingdom,UK and Ireland,,"£1,350",Babington House,NaN km,https://sohomap.cc/soho-house-cities
+Leeds,United Kingdom,UK and Ireland,,"£1,350",Soho House Manchester,NaN km,https://sohomap.cc/soho-house-cities
+Bangalore,India,Asia and Australia,,"₹160,500",Soho House Mumbai,NaN km,https://sohomap.cc/soho-house-cities
+Goa,India,Asia and Australia,,"₹160,500",Soho House Mumbai,NaN km,https://sohomap.cc/soho-house-cities
+Hyderabad,India,Asia and Australia,,"₹160,500",Soho House Mumbai,NaN km,https://sohomap.cc/soho-house-cities
+Jaipur,India,Asia and Australia,,"₹160,500",Soho House Mumbai,NaN km,https://sohomap.cc/soho-house-cities
+Kolkata,India,Asia and Australia,,"₹160,500",Soho House Bangkok,NaN km,https://sohomap.cc/soho-house-cities
+New Delhi,India,Asia and Australia,,"₹160,500",Soho House Mumbai,NaN km,https://sohomap.cc/soho-house-cities
+Melbourne,Australia,Asia and Australia,,"A$2,475",Soho House Bangkok,NaN km,https://sohomap.cc/soho-house-cities
+Vancouver,Canada,North America,,"C$2,475",Soho House Portland,NaN km,https://sohomap.cc/soho-house-cities
+Montreal,Canada,North America,,"C$1,850",Soho House Toronto,NaN km,https://sohomap.cc/soho-house-cities
+Madrid,Spain,Europe,,"€1,620",Soho Farmhouse Ibiza,NaN km,https://sohomap.cc/soho-house-cities
+Milan,Italy,Europe,,"€1,620",Soho House Rome,NaN km,https://sohomap.cc/soho-house-cities
+Sydney,Australia,Asia and Australia,,"A$2,475",Soho House Hong Kong,NaN km,https://sohomap.cc/soho-house-cities
+Palm Springs,United States,North America,,"$2,475",Soho Warehouse,NaN km,https://sohomap.cc/soho-house-cities
