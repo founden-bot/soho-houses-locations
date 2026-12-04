@@ -1,0 +1,53 @@
+{
+  "profile": "tabular-data-package",
+  "name": "soho-houses-worldwide",
+  "title": "Soho Houses Worldwide and Private Members Clubs Dataset (2026)",
+  "description": "Open GeoJSON and CSV dataset of all 58 Soho House locations worldwide (48 open, 10 announced for 2027-2028), 2026 membership pricing by club, 28 bedroom rules, 50 Cities Without Houses rates, and 49 comparable private members clubs.",
+  "homepage": "https://sohomap.cc",
+  "version": "2026.12.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "soho-houses-geojson",
+      "path": "soho-houses.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "soho-houses",
+      "path": "soho-houses.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "membership-prices-2026",
+      "path": "soho-houses-membership-prices-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "bedrooms-2026",
+      "path": "soho-houses-bedrooms-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "private-members-clubs",
+      "path": "private-members-clubs-alternatives.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cities-without-houses-2026",
+      "path": "cities-without-houses-prices-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
