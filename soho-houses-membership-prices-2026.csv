@@ -1,0 +1,49 @@
+name,slug,city,country,status,local_house_annual,every_house_annual,joining_fee,closest_hotel,url
+Soho House Bangkok,soho-house-bangkok,Bangkok,Thailand,open,"฿61,800","฿139,050","฿30,000 (฿15,000 under 27)",Public House,https://sohomap.cc/houses/soho-house-bangkok
+Soho House Hong Kong,soho-house-hong-kong,Hong Kong,China,open,"HK$20,600","HK$36,050","HK$4,940 (HK$2,470 under 27)",The Jervois,https://sohomap.cc/houses/soho-house-hong-kong
+Soho House Mumbai,soho-house-mumbai,Mumbai,India,open,"₹200,000","₹330,000","₹48,000 (₹24,000 under 27)",JW Marriott Mumbai Juhu,https://sohomap.cc/houses/soho-house-mumbai
+Soho House Tokyo,soho-house-tokyo,Tokyo,Japan,open,"¥505,000","¥620,000","¥90,000 (¥45,000 under 27)",The Aoyama Grand Hotel,https://sohomap.cc/houses/soho-house-tokyo
+Soho House Amsterdam,soho-house-amsterdam,Amsterdam,Netherlands,open,"€2,500","€3,300",€525 (€300 under 27),"The Hoxton, Amsterdam",https://sohomap.cc/houses/soho-house-amsterdam
+Soho House Barcelona,soho-house-barcelona,Barcelona,Spain,open,"€2,800","€3,300",€525 (€300 under 27),Hotel Medinaceli,https://sohomap.cc/houses/soho-house-barcelona
+Barcelona Pool House,barcelona-pool-house,Barcelona,Spain,open,"€2,800","€3,300",€525 (€300 under 27),Mirlo Barcelona,https://sohomap.cc/houses/barcelona-pool-house
+Soho House Berlin,soho-house-berlin,Berlin,Germany,open,"€2,450","€3,300",€525 (€300 under 27),Casa Camper Berlin,https://sohomap.cc/houses/soho-house-berlin
+Soho House Copenhagen,soho-house-copenhagen,Copenhagen,Denmark,open,"DKK 10,100","DKK 23,000","DKK 3,850 (DKK 2,200 under 27)",Copenhagen Strand,https://sohomap.cc/houses/soho-house-copenhagen
+Little Beach House Barcelona,little-beach-house-barcelona,Garraf,Spain,open,"€1,300","€3,300",€525 (€300 under 27),MiM Sitges,https://sohomap.cc/houses/little-beach-house-barcelona
+Soho House Istanbul,soho-house-istanbul,Istanbul,Turkey,open,"€2,500","€3,300",€525 (€300 under 27),Soho House Istanbul,https://sohomap.cc/houses/soho-house-istanbul
+Soho Roc House,soho-roc-house,Mykonos,Greece,open,"€1,300","€3,300",€525 (€300 under 27),Aelo Mykonos Hotel,https://sohomap.cc/houses/soho-roc-house
+Soho House Paris,soho-house-paris,Paris,France,open,"€2,500","€3,650",€525 (€300 under 27),Grand Pigalle Experimental,https://sohomap.cc/houses/soho-house-paris
+Soho House Rome,soho-house-rome,Rome,Italy,open,"€2,450","€3,300",€525 (€300 under 27),Ateneo Garden Palace,https://sohomap.cc/houses/soho-house-rome
+Soho Farmhouse Ibiza,soho-farmhouse-ibiza,"Santa Gertrudis de Fruitera, Ibiza",Spain,open,"€2,800","€3,300",€525 (€300 under 27),Gatzara Suites Santa Gertrudis,https://sohomap.cc/houses/soho-farmhouse-ibiza
+Soho House Stockholm,soho-house-stockholm,Stockholm,Sweden,open,"SEK 16,800","SEK 29,500","SEK 5,500 (SEK 3,300 under 27)",Villa Dagmar,https://sohomap.cc/houses/soho-house-stockholm
+"Soho House Tel Aviv, Jaffa",soho-house-tel-aviv-jaffa,Tel Aviv-Jaffa,Israel,open,"₪8,750","₪11,100","₪1,900 (₪1,100 under 27)",Soho House Tel Aviv,https://sohomap.cc/houses/soho-house-tel-aviv-jaffa
+Soho House São Paulo,soho-house-sao-paulo,São Paulo,Brazil,open,"R$10,200","R$22,100","R$3,800 (R$1,630 under 27)",Tivoli Mofarrej,https://sohomap.cc/houses/soho-house-sao-paulo
+Soho House Austin,soho-house-austin,Austin,United States,open,"$3,750","$6,000","$1,000 ($425 under 27)",Hotel San Jose,https://sohomap.cc/houses/soho-house-austin
+DUMBO House,dumbo-house,Brooklyn,United States,open,"$3,800","$6,000","$1,000 ($425 under 27)",1 Hotel Brooklyn Bridge,https://sohomap.cc/houses/dumbo-house
+Soho House Chicago,soho-house-chicago,Chicago,United States,open,"$3,500","$6,000","$1,000 ($425 under 27)","The Hoxton, Chicago",https://sohomap.cc/houses/soho-house-chicago
+Soho House West Hollywood,soho-house-west-hollywood,Los Angeles,United States,open,"$3,900","$6,000","$1,000 ($425 under 27)",The West Hollywood EDITION,https://sohomap.cc/houses/soho-house-west-hollywood
+Soho Warehouse,soho-warehouse,Los Angeles,United States,open,"$3,900","$6,000","$1,000 ($425 under 27)",kodō hotel,https://sohomap.cc/houses/soho-warehouse
+Little Beach House Malibu,little-beach-house-malibu,Malibu,United States,open,"$6,800","$11,850","$1,000 ($425 under 27)",Malibu Beach Inn,https://sohomap.cc/houses/little-beach-house-malibu
+Soho House Mexico City,soho-house-mexico-city,Mexico City,Mexico,open,"MX$58,800","MX$94,750","MX$20,500 (MX$8,500 under 27)",Hotel Carlota,https://sohomap.cc/houses/soho-house-mexico-city
+Miami Pool House,miami-pool-house,Miami,United States,open,"$3,750","$6,000","$1,000 ($425 under 27)",Mia Wynwood,https://sohomap.cc/houses/miami-pool-house
+Soho Beach House Miami,soho-beach-house-miami,Miami Beach,United States,open,"$4,200","$6,000","$1,000 ($425 under 27)",Eden Roc Miami Beach,https://sohomap.cc/houses/soho-beach-house-miami
+Soho House Nashville,soho-house-nashville,Nashville,United States,open,"$3,800","$6,000","$1,000 ($425 under 27)",Memoir Wedgewood Houston,https://sohomap.cc/houses/soho-house-nashville
+Soho House New York,soho-house-new-york,New York,United States,open,"$3,800","$6,000","$1,000 ($425 under 27)",Gansevoort Meatpacking,https://sohomap.cc/houses/soho-house-new-york
+Ludlow House,ludlow-house,New York,United States,open,"$3,200","$6,000","$1,000 ($425 under 27)",The Ludlow Hotel,https://sohomap.cc/houses/ludlow-house
+Soho House Portland,soho-house-portland,Portland,United States,open,"$2,500","$4,900","$1,000 ($425 under 27)",Jupiter Hotel,https://sohomap.cc/houses/soho-house-portland
+Soho House Toronto,soho-house-toronto,Toronto,Canada,open,"C$2,250","C$5,900","C$1,000 (C$425 under 27)",One King West,https://sohomap.cc/houses/soho-house-toronto
+Soho House Holloway,soho-house-holloway,West Hollywood,United States,open,"$3,900","$6,000","$1,000 ($425 under 27)",The Sun Rose West Hollywood,https://sohomap.cc/houses/soho-house-holloway
+Brighton Beach House,brighton-beach-house,Brighton,United Kingdom,open,"£2,100","£4,000",£550 (£330 under 27),Drakes Hotel,https://sohomap.cc/houses/brighton-beach-house
+Babington House,babington-house,Frome,United Kingdom,open,"£2,200","£4,500",£550 (£330 under 27),The George Inn & Plaine,https://sohomap.cc/houses/babington-house
+Soho Farmhouse,soho-farmhouse,"Great Tew, Oxfordshire",United Kingdom,open,"£3,900","£4,500",£550 (£330 under 27),The Falkland Arms,https://sohomap.cc/houses/soho-farmhouse
+Soho House 40 Greek Street,soho-house-40-greek-street,London,United Kingdom,open,"£2,200","£4,500",£550 (£330 under 27),Hazlitt's Hotel,https://sohomap.cc/houses/soho-house-40-greek-street
+Shoreditch House,shoreditch-house,London,United Kingdom,open,"£3,500","£4,500",£550 (£330 under 27),Redchurch Townhouse,https://sohomap.cc/houses/shoreditch-house
+Soho House 76 Dean Street,soho-house-76-dean-street,London,United Kingdom,open,"£2,200","£4,500",£550 (£330 under 27),The Soho Hotel,https://sohomap.cc/houses/soho-house-76-dean-street
+White City House,white-city-house,London,United Kingdom,open,"£3,500","£4,500",£550 (£330 under 27),Dorsett Shepherds Bush,https://sohomap.cc/houses/white-city-house
+180 House,180-house,London,United Kingdom,open,"£3,500","£4,500",£550 (£330 under 27),One Aldwych,https://sohomap.cc/houses/180-house
+Electric House,electric-house,London,United Kingdom,open,"£1,300","£4,500",£550 (£330 under 27),The Portobello Hotel,https://sohomap.cc/houses/electric-house
+High Road House,high-road-house,London,United Kingdom,open,"£1,300","£4,500",£550 (£330 under 27),Spark by Hilton London Chiswick,https://sohomap.cc/houses/high-road-house
+Little House Mayfair,little-house-mayfair,London,United Kingdom,open,"£1,300","£4,500",£550 (£330 under 27),The Washington Mayfair Hotel,https://sohomap.cc/houses/little-house-mayfair
+Little House Balham,little-house-balham,London,United Kingdom,open,"£1,300","£4,500",£550 (£330 under 27),The Bedford Balham,https://sohomap.cc/houses/little-house-balham
+Soho House Manchester,soho-house-manchester,Manchester,United Kingdom,open,"£3,200","£4,000",£550 (£330 under 27),"The Rex, formerly Hotel Gotham",https://sohomap.cc/houses/soho-house-manchester
+Soho House Los Cabos,soho-house-los-cabos,Los Cabos,Mexico,announced,"MX$87,000","MX$121,000","MX$21,000",Esperanza,https://sohomap.cc/houses/soho-house-los-cabos
+Soho House Venice Beach,soho-house-venice-beach,Los Angeles,United States,announced,"$4,200","$6,000","$1,000 ($425 under 27)",Hotel Erwin Venice Beach,https://sohomap.cc/houses/soho-house-venice-beach
