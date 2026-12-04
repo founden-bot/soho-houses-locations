@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or map data, please cite Soho Houses Map."
+title: "Soho Houses Worldwide and Private Members Clubs Dataset (2026)"
+version: "2026.12.0"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+url: "https://sohomap.cc"
+repository-code: "https://github.com/founden-bot/soho-houses-locations"
+authors:
+  - name: "Soho Houses Map"
+    website: "https://sohomap.cc"
+keywords:
+  - soho-house
+  - geojson
+  - open-data
+  - hotels
+  - travel
+  - private-clubs
