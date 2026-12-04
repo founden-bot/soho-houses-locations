@@ -17,6 +17,7 @@ Explore every club on the live interactive map at **[sohomap.cc](https://sohomap
 - [Soho House Bedroom Prices & How to Book](https://sohomap.cc/blog/soho-house-bedrooms-prices-and-how-to-book)
 - [Soho House Membership Cost 2026: Prices for Every House](https://sohomap.cc/blog/soho-house-membership-cost)
 - [New Soho House Openings in 2027 and 2028](https://sohomap.cc/blog/new-soho-house-openings)
+- [Soho House Christmas & Festive City Breaks (2026)](https://sohomap.cc/blog/soho-house-christmas-and-winter-city-breaks)
 - [Soho House Winter Sun & New Year's Breaks](https://sohomap.cc/blog/soho-house-winter-sun-and-new-years-breaks)
 - [Private Members' Clubs & Soho House Alternatives by City](https://sohomap.cc/clubs)
 
