@@ -1,0 +1,1342 @@
+{
+  "type": "FeatureCollection",
+  "name": "Soho Houses Worldwide (2026)",
+  "source": "https://sohomap.cc",
+  "updated": "2026-12-04",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.567,
+          13.7404
+        ]
+      },
+      "properties": {
+        "name": "Soho House Bangkok",
+        "slug": "soho-house-bangkok",
+        "status": "open",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "region": "Asia Pacific",
+        "address": "267 Soi Sukhumvit 31, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand",
+        "opened": "2023",
+        "closest_hotel": "Public House",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-bangkok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1475,
+          22.2868
+        ]
+      },
+      "properties": {
+        "name": "Soho House Hong Kong",
+        "slug": "soho-house-hong-kong",
+        "status": "open",
+        "city": "Hong Kong",
+        "country": "China",
+        "region": "Asia Pacific",
+        "address": "33 Des Voeux Road West, Sheung Wan, Hong Kong",
+        "opened": "2019",
+        "closest_hotel": "The Jervois",
+        "closest_hotel_distance": "6 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-hong-kong"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82729,
+          19.09016
+        ]
+      },
+      "properties": {
+        "name": "Soho House Mumbai",
+        "slug": "soho-house-mumbai",
+        "status": "open",
+        "city": "Mumbai",
+        "country": "India",
+        "region": "Asia Pacific",
+        "address": "16 Juhu Tara Road, Santacruz West, Mumbai 400049, India",
+        "opened": "2018",
+        "closest_hotel": "JW Marriott Mumbai Juhu",
+        "closest_hotel_distance": "21 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-mumbai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7155,
+          35.6647
+        ]
+      },
+      "properties": {
+        "name": "Soho House Tokyo",
+        "slug": "soho-house-tokyo",
+        "status": "open",
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": "Asia Pacific",
+        "address": "Omotesando Grid Tower, 3-8-35 Minami-Aoyama, Minato City, Tokyo 107-0062, Japan",
+        "opened": "2026",
+        "closest_hotel": "The Aoyama Grand Hotel",
+        "closest_hotel_distance": "9 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-tokyo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8892,
+          52.37205
+        ]
+      },
+      "properties": {
+        "name": "Soho House Amsterdam",
+        "slug": "soho-house-amsterdam",
+        "status": "open",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": "Europe & Middle East",
+        "address": "Spuistraat 210, 1012 VT Amsterdam, Netherlands",
+        "opened": "2018",
+        "closest_hotel": "The Hoxton, Amsterdam",
+        "closest_hotel_distance": "2 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-amsterdam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1793,
+          41.3782
+        ]
+      },
+      "properties": {
+        "name": "Soho House Barcelona",
+        "slug": "soho-house-barcelona",
+        "status": "open",
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "address": "Plaça del Duc de Medinaceli 4, 08002 Barcelona, Spain",
+        "opened": "2016",
+        "closest_hotel": "Hotel Medinaceli",
+        "closest_hotel_distance": "1 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-barcelona"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13509,
+          41.41256
+        ]
+      },
+      "properties": {
+        "name": "Barcelona Pool House",
+        "slug": "barcelona-pool-house",
+        "status": "open",
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "address": "Avinguda del Tibidabo 23-25, 08022 Barcelona, Spain",
+        "opened": "2025",
+        "closest_hotel": "Mirlo Barcelona",
+        "closest_hotel_distance": "2 min walk",
+        "url": "https://sohomap.cc/houses/barcelona-pool-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.41547,
+          52.5276
+        ]
+      },
+      "properties": {
+        "name": "Soho House Berlin",
+        "slug": "soho-house-berlin",
+        "status": "open",
+        "city": "Berlin",
+        "country": "Germany",
+        "region": "Europe & Middle East",
+        "address": "Torstraße 1, 10119 Berlin, Germany",
+        "opened": "2010",
+        "closest_hotel": "Casa Camper Berlin",
+        "closest_hotel_distance": "13 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-berlin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59192,
+          55.6778
+        ]
+      },
+      "properties": {
+        "name": "Soho House Copenhagen",
+        "slug": "soho-house-copenhagen",
+        "status": "open",
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "region": "Europe & Middle East",
+        "address": "Havnegade 44, 1058 Copenhagen, Denmark",
+        "opened": "2022",
+        "closest_hotel": "Copenhagen Strand",
+        "closest_hotel_distance": "2 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-copenhagen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9045,
+          41.2547
+        ]
+      },
+      "properties": {
+        "name": "Little Beach House Barcelona",
+        "slug": "little-beach-house-barcelona",
+        "status": "open",
+        "city": "Garraf",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "address": "Carrer Mirador del Port, 1, 08871 Garraf, Barcelona, Spain",
+        "opened": "2018",
+        "closest_hotel": "MiM Sitges",
+        "closest_hotel_distance": "8.7 km away",
+        "url": "https://sohomap.cc/houses/little-beach-house-barcelona"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.97312,
+          41.03029
+        ]
+      },
+      "properties": {
+        "name": "Soho House Istanbul",
+        "slug": "soho-house-istanbul",
+        "status": "open",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "region": "Europe & Middle East",
+        "address": "Meşrutiyet Caddesi 56, 34430 Beyoğlu, Istanbul, Turkey",
+        "opened": "2015",
+        "closest_hotel": "Soho House Istanbul",
+        "closest_hotel_distance": "at the House itself",
+        "url": "https://sohomap.cc/houses/soho-house-istanbul"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3524,
+          37.4084
+        ]
+      },
+      "properties": {
+        "name": "Soho Roc House",
+        "slug": "soho-roc-house",
+        "status": "open",
+        "city": "Mykonos",
+        "country": "Greece",
+        "region": "Europe & Middle East",
+        "address": "Paraga Beach, 846 00 Mykonos, Greece",
+        "opened": "2020",
+        "closest_hotel": "Aelo Mykonos Hotel",
+        "closest_hotel_distance": "9 min walk",
+        "url": "https://sohomap.cc/houses/soho-roc-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.33245,
+          48.87971
+        ]
+      },
+      "properties": {
+        "name": "Soho House Paris",
+        "slug": "soho-house-paris",
+        "status": "open",
+        "city": "Paris",
+        "country": "France",
+        "region": "Europe & Middle East",
+        "address": "45 Rue la Bruyère, 75009 Paris, France",
+        "opened": "2021",
+        "closest_hotel": "Grand Pigalle Experimental",
+        "closest_hotel_distance": "7 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51446,
+          41.90045
+        ]
+      },
+      "properties": {
+        "name": "Soho House Rome",
+        "slug": "soho-house-rome",
+        "status": "open",
+        "city": "Rome",
+        "country": "Italy",
+        "region": "Europe & Middle East",
+        "address": "Via Cesare de Lollis 14, 00185 Rome, Italy",
+        "opened": "2021",
+        "closest_hotel": "Ateneo Garden Palace",
+        "closest_hotel_distance": "6 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-rome"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4258,
+          38.9989
+        ]
+      },
+      "properties": {
+        "name": "Soho Farmhouse Ibiza",
+        "slug": "soho-farmhouse-ibiza",
+        "status": "open",
+        "city": "Santa Gertrudis de Fruitera, Ibiza",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "address": "Diseminat Poligon 27 Santa Gertrudis, 9, 07814 Santa Eularia des Riu, Ibiza, Balearic Islands, Spain",
+        "opened": "2025",
+        "closest_hotel": "Gatzara Suites Santa Gertrudis",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/soho-farmhouse-ibiza"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0775,
+          59.33667
+        ]
+      },
+      "properties": {
+        "name": "Soho House Stockholm",
+        "slug": "soho-house-stockholm",
+        "status": "open",
+        "city": "Stockholm",
+        "country": "Sweden",
+        "region": "Europe & Middle East",
+        "address": "Majorsgatan 7, 114 47 Stockholm, Sweden",
+        "opened": "2022",
+        "closest_hotel": "Villa Dagmar",
+        "closest_hotel_distance": "2 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-stockholm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7527,
+          32.0538
+        ]
+      },
+      "properties": {
+        "name": "Soho House Tel Aviv, Jaffa",
+        "slug": "soho-house-tel-aviv-jaffa",
+        "status": "open",
+        "city": "Tel Aviv-Jaffa",
+        "country": "Israel",
+        "region": "Europe & Middle East",
+        "address": "27 Yefet Street, Jaffa, Tel Aviv-Yafo 6813005, Israel",
+        "opened": "2021",
+        "closest_hotel": "Soho House Tel Aviv",
+        "closest_hotel_distance": "at the House itself",
+        "url": "https://sohomap.cc/houses/soho-house-tel-aviv-jaffa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.32708,
+          12.70484
+        ]
+      },
+      "properties": {
+        "name": "Soho Beach House Canouan",
+        "slug": "soho-beach-house-canouan",
+        "status": "open",
+        "city": "Canouan",
+        "country": "Saint Vincent and the Grenadines",
+        "region": "Latin America & Caribbean",
+        "address": "Grand Bay, Charlestown, Canouan Island, VC0450, Saint Vincent and the Grenadines",
+        "opened": "2021",
+        "closest_hotel": "Soho Beach House Canouan",
+        "closest_hotel_distance": "at the House itself",
+        "url": "https://sohomap.cc/houses/soho-beach-house-canouan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.65306,
+          -23.56083
+        ]
+      },
+      "properties": {
+        "name": "Soho House São Paulo",
+        "slug": "soho-house-sao-paulo",
+        "status": "open",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "region": "Latin America & Caribbean",
+        "address": "Rua São Carlos do Pinhal 764, Bela Vista, São Paulo, SP 01333-000, Brazil",
+        "opened": "2024",
+        "closest_hotel": "Tivoli Mofarrej",
+        "closest_hotel_distance": "7 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-sao-paulo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7477,
+          30.2545
+        ]
+      },
+      "properties": {
+        "name": "Soho House Austin",
+        "slug": "soho-house-austin",
+        "status": "open",
+        "city": "Austin",
+        "country": "United States",
+        "region": "North America",
+        "address": "1011 S Congress Ave, Building 2, Suite 100, Austin, TX 78704",
+        "opened": "2021",
+        "closest_hotel": "Hotel San Jose",
+        "closest_hotel_distance": "8 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-austin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9886,
+          40.7033
+        ]
+      },
+      "properties": {
+        "name": "DUMBO House",
+        "slug": "dumbo-house",
+        "status": "open",
+        "city": "Brooklyn",
+        "country": "United States",
+        "region": "North America",
+        "address": "55 Water Street, Empire Stores, Brooklyn, NY 11201",
+        "opened": "2018",
+        "closest_hotel": "1 Hotel Brooklyn Bridge",
+        "closest_hotel_distance": "10 min walk",
+        "url": "https://sohomap.cc/houses/dumbo-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.64838,
+          41.88387
+        ]
+      },
+      "properties": {
+        "name": "Soho House Chicago",
+        "slug": "soho-house-chicago",
+        "status": "open",
+        "city": "Chicago",
+        "country": "United States",
+        "region": "North America",
+        "address": "113-125 North Green Street, Chicago, IL 60607",
+        "opened": "2014",
+        "closest_hotel": "The Hoxton, Chicago",
+        "closest_hotel_distance": "4 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-chicago"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3926,
+          34.0898
+        ]
+      },
+      "properties": {
+        "name": "Soho House West Hollywood",
+        "slug": "soho-house-west-hollywood",
+        "status": "open",
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "address": "9200 Sunset Boulevard, West Hollywood, CA 90069",
+        "opened": "2010",
+        "closest_hotel": "The West Hollywood EDITION",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-west-hollywood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2297,
+          34.0314
+        ]
+      },
+      "properties": {
+        "name": "Soho Warehouse",
+        "slug": "soho-warehouse",
+        "status": "open",
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "address": "1000 S Santa Fe Ave, Los Angeles, CA 90021",
+        "opened": "2019",
+        "closest_hotel": "kodō hotel",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/soho-warehouse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.6693,
+          34.0388
+        ]
+      },
+      "properties": {
+        "name": "Little Beach House Malibu",
+        "slug": "little-beach-house-malibu",
+        "status": "open",
+        "city": "Malibu",
+        "country": "United States",
+        "region": "North America",
+        "address": "22716 Pacific Coast Highway, Malibu, CA 90265",
+        "opened": "2016",
+        "closest_hotel": "Malibu Beach Inn",
+        "closest_hotel_distance": "8 min walk",
+        "url": "https://sohomap.cc/houses/little-beach-house-malibu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1538,
+          19.4312
+        ]
+      },
+      "properties": {
+        "name": "Soho House Mexico City",
+        "slug": "soho-house-mexico-city",
+        "status": "open",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "region": "North America",
+        "address": "Calle Versalles 28, Colonia Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX, Mexico",
+        "opened": "2023",
+        "closest_hotel": "Hotel Carlota",
+        "closest_hotel_distance": "16 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-mexico-city"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1925,
+          25.8016
+        ]
+      },
+      "properties": {
+        "name": "Miami Pool House",
+        "slug": "miami-pool-house",
+        "status": "open",
+        "city": "Miami",
+        "country": "United States",
+        "region": "North America",
+        "address": "105-107 NE 25th Street, Miami, FL 33137",
+        "opened": "2022",
+        "closest_hotel": "Mia Wynwood",
+        "closest_hotel_distance": "8 min walk",
+        "url": "https://sohomap.cc/houses/miami-pool-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1223,
+          25.81588
+        ]
+      },
+      "properties": {
+        "name": "Soho Beach House Miami",
+        "slug": "soho-beach-house-miami",
+        "status": "open",
+        "city": "Miami Beach",
+        "country": "United States",
+        "region": "North America",
+        "address": "4385 Collins Avenue, Miami Beach, FL 33140, United States",
+        "opened": "2010",
+        "closest_hotel": "Eden Roc Miami Beach",
+        "closest_hotel_distance": "7 min walk",
+        "url": "https://sohomap.cc/houses/soho-beach-house-miami"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.76921,
+          36.14326
+        ]
+      },
+      "properties": {
+        "name": "Soho House Nashville",
+        "slug": "soho-house-nashville",
+        "status": "open",
+        "city": "Nashville",
+        "country": "United States",
+        "region": "North America",
+        "address": "500 Houston Street, Nashville, TN 37203",
+        "opened": "2022",
+        "closest_hotel": "Memoir Wedgewood Houston",
+        "closest_hotel_distance": "6 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-nashville"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.00592,
+          40.74064
+        ]
+      },
+      "properties": {
+        "name": "Soho House New York",
+        "slug": "soho-house-new-york",
+        "status": "open",
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "address": "29-35 Ninth Avenue, New York, NY 10014",
+        "opened": "2003",
+        "closest_hotel": "Gansevoort Meatpacking",
+        "closest_hotel_distance": "2 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-new-york"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9874,
+          40.7211
+        ]
+      },
+      "properties": {
+        "name": "Ludlow House",
+        "slug": "ludlow-house",
+        "status": "open",
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "address": "139 Ludlow Street, New York, NY 10002",
+        "opened": "2016",
+        "closest_hotel": "The Ludlow Hotel",
+        "closest_hotel_distance": "2 min walk",
+        "url": "https://sohomap.cc/houses/ludlow-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.65515,
+          45.521
+        ]
+      },
+      "properties": {
+        "name": "Soho House Portland",
+        "slug": "soho-house-portland",
+        "status": "open",
+        "city": "Portland",
+        "country": "United States",
+        "region": "North America",
+        "address": "1025 SE Pine St, Portland, OR 97214",
+        "opened": "2024",
+        "closest_hotel": "Jupiter Hotel",
+        "closest_hotel_distance": "4 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-portland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3864,
+          43.6489
+        ]
+      },
+      "properties": {
+        "name": "Soho House Toronto",
+        "slug": "soho-house-toronto",
+        "status": "open",
+        "city": "Toronto",
+        "country": "Canada",
+        "region": "North America",
+        "address": "192 Adelaide Street West, Toronto, ON M5H 0A4",
+        "opened": "2012",
+        "closest_hotel": "One King West",
+        "closest_hotel_distance": "11 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-toronto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37546,
+          34.09078
+        ]
+      },
+      "properties": {
+        "name": "Soho House Holloway",
+        "slug": "soho-house-holloway",
+        "status": "open",
+        "city": "West Hollywood",
+        "country": "United States",
+        "region": "North America",
+        "address": "8465 Holloway Drive, West Hollywood, CA 90069",
+        "opened": "2022",
+        "closest_hotel": "The Sun Rose West Hollywood",
+        "closest_hotel_distance": "8 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-holloway"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1353,
+          50.8196
+        ]
+      },
+      "properties": {
+        "name": "Brighton Beach House",
+        "slug": "brighton-beach-house",
+        "status": "open",
+        "city": "Brighton",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "The Terraces, Madeira Drive, Brighton BN2 1AY, United Kingdom",
+        "opened": "2022",
+        "closest_hotel": "Drakes Hotel",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/brighton-beach-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.42508,
+          51.25797
+        ]
+      },
+      "properties": {
+        "name": "Babington House",
+        "slug": "babington-house",
+        "status": "open",
+        "city": "Frome",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "Babington, Frome, Somerset, BA11 3RW, United Kingdom",
+        "opened": "1998",
+        "closest_hotel": "The George Inn & Plaine",
+        "closest_hotel_distance": "5.3 miles away",
+        "url": "https://sohomap.cc/houses/babington-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.42251,
+          51.93916
+        ]
+      },
+      "properties": {
+        "name": "Soho Farmhouse",
+        "slug": "soho-farmhouse",
+        "status": "open",
+        "city": "Great Tew, Oxfordshire",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "Great Tew, Chipping Norton, OX7 4JS, United Kingdom",
+        "opened": "2015",
+        "closest_hotel": "The Falkland Arms",
+        "closest_hotel_distance": "1.5 miles away",
+        "url": "https://sohomap.cc/houses/soho-farmhouse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1306,
+          51.5133
+        ]
+      },
+      "properties": {
+        "name": "Soho House 40 Greek Street",
+        "slug": "soho-house-40-greek-street",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "40 Greek Street, London W1D 4EB",
+        "opened": "1995",
+        "closest_hotel": "Hazlitt's Hotel",
+        "closest_hotel_distance": "3 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-40-greek-street"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.07642,
+          51.52374
+        ]
+      },
+      "properties": {
+        "name": "Shoreditch House",
+        "slug": "shoreditch-house",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "1 Ebor Street, Tea Building, Shoreditch, London E1 6AW, United Kingdom",
+        "opened": "2007",
+        "closest_hotel": "Redchurch Townhouse",
+        "closest_hotel_distance": "3 min walk",
+        "url": "https://sohomap.cc/houses/shoreditch-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13299,
+          51.5139
+        ]
+      },
+      "properties": {
+        "name": "Soho House 76 Dean Street",
+        "slug": "soho-house-76-dean-street",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "76 Dean Street, Soho, London W1D 3SQ, United Kingdom",
+        "opened": "2015",
+        "closest_hotel": "The Soho Hotel",
+        "closest_hotel_distance": "1 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-76-dean-street"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2263,
+          51.5099
+        ]
+      },
+      "properties": {
+        "name": "White City House",
+        "slug": "white-city-house",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "101 Wood Lane, White City, London W12 7FR, United Kingdom",
+        "opened": "2017",
+        "closest_hotel": "Dorsett Shepherds Bush",
+        "closest_hotel_distance": "11 min walk",
+        "url": "https://sohomap.cc/houses/white-city-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1149,
+          51.5125
+        ]
+      },
+      "properties": {
+        "name": "180 House",
+        "slug": "180-house",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "180 Strand, London WC2R 1EA, United Kingdom",
+        "opened": "2021",
+        "closest_hotel": "One Aldwych",
+        "closest_hotel_distance": "6 min walk",
+        "url": "https://sohomap.cc/houses/180-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.205,
+          51.5155
+        ]
+      },
+      "properties": {
+        "name": "Electric House",
+        "slug": "electric-house",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "191 Portobello Road, Notting Hill, London W11 2ED, United Kingdom",
+        "opened": "2001",
+        "closest_hotel": "The Portobello Hotel",
+        "closest_hotel_distance": "6 min walk",
+        "url": "https://sohomap.cc/houses/electric-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2547,
+          51.4929
+        ]
+      },
+      "properties": {
+        "name": "High Road House",
+        "slug": "high-road-house",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "162-170 Chiswick High Road, Chiswick, London W4 1PR, United Kingdom",
+        "opened": "2006",
+        "closest_hotel": "Spark by Hilton London Chiswick",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/high-road-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1469,
+          51.5071
+        ]
+      },
+      "properties": {
+        "name": "Little House Mayfair",
+        "slug": "little-house-mayfair",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "2 Queen Street, Mayfair, London W1J 5PA, United Kingdom",
+        "opened": "2012",
+        "closest_hotel": "The Washington Mayfair Hotel",
+        "closest_hotel_distance": "1 min walk",
+        "url": "https://sohomap.cc/houses/little-house-mayfair"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1508,
+          51.4447
+        ]
+      },
+      "properties": {
+        "name": "Little House Balham",
+        "slug": "little-house-balham",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "15-19 Bedford Hill, Balham, London SW12 9DS",
+        "opened": "2022",
+        "closest_hotel": "The Bedford Balham",
+        "closest_hotel_distance": "4 min walk",
+        "url": "https://sohomap.cc/houses/little-house-balham"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1457,
+          51.5126
+        ]
+      },
+      "properties": {
+        "name": "Soho Mews House",
+        "slug": "soho-mews-house",
+        "status": "open",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "8 Lancashire Court, Mayfair, London W1S 1EY, United Kingdom",
+        "opened": "2024",
+        "closest_hotel": "Brown's Hotel",
+        "closest_hotel_distance": "8 min walk",
+        "url": "https://sohomap.cc/houses/soho-mews-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.25581,
+          53.47888
+        ]
+      },
+      "properties": {
+        "name": "Soho House Manchester",
+        "slug": "soho-house-manchester",
+        "status": "open",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "Old Granada Studios, Atherton Street (off Quay Street), Manchester M3 4FB, United Kingdom",
+        "opened": "2025",
+        "closest_hotel": "The Rex, formerly Hotel Gotham",
+        "closest_hotel_distance": "15 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-manchester"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6725,
+          51.49
+        ]
+      },
+      "properties": {
+        "name": "River House",
+        "slug": "river-house",
+        "status": "open",
+        "city": "Windsor",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "address": "Windsor Road, Water Oakley, Windsor SL4 5UR, United Kingdom",
+        "opened": "2024",
+        "closest_hotel": "Oakley Court",
+        "closest_hotel_distance": "1 min walk",
+        "url": "https://sohomap.cc/houses/river-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6948,
+          40.4244
+        ]
+      },
+      "properties": {
+        "name": "Soho House Madrid",
+        "slug": "soho-house-madrid",
+        "status": "announced",
+        "city": "Madrid",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "address": "Chueca district (near the Church of Santa Barbara / Plaza de Santa Barbara), Madrid, Spain. Exact street address not yet publicly disclosed.",
+        "opened": null,
+        "closest_hotel": "Hotel Orfila",
+        "closest_hotel_distance": "6 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-madrid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2017,
+          45.4659
+        ]
+      },
+      "properties": {
+        "name": "Soho House Milan",
+        "slug": "soho-house-milan",
+        "status": "announced",
+        "city": "Milan",
+        "country": "Italy",
+        "region": "Europe & Middle East",
+        "address": "Via Pietro Mascagni 8, 20122 Milan, Italy",
+        "opened": "2028",
+        "closest_hotel": "Château Monfort",
+        "closest_hotel_distance": "9 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-milan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.8255,
+          22.9047
+        ]
+      },
+      "properties": {
+        "name": "Soho House Los Cabos",
+        "slug": "soho-house-los-cabos",
+        "status": "announced",
+        "city": "Los Cabos",
+        "country": "Mexico",
+        "region": "North America",
+        "address": "Carretera Transpeninsular KM 10.3, Cabo del Sol, 23410 Cabo San Lucas, Baja California Sur, Mexico",
+        "opened": null,
+        "closest_hotel": "Esperanza",
+        "closest_hotel_distance": "2.8 km away",
+        "url": "https://sohomap.cc/houses/soho-house-los-cabos"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4695,
+          33.9915
+        ]
+      },
+      "properties": {
+        "name": "Soho House Venice Beach",
+        "slug": "soho-house-venice-beach",
+        "status": "announced",
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "address": "Venice, Los Angeles, CA, steps from Abbot Kinney Boulevard. Exact street address not yet publicly disclosed.",
+        "opened": "2027",
+        "closest_hotel": "Hotel Erwin Venice Beach",
+        "closest_hotel_distance": "10 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-venice-beach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9887,
+          40.7459
+        ]
+      },
+      "properties": {
+        "name": "Soho House NoMad",
+        "slug": "soho-house-nomad",
+        "status": "announced",
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "address": "The Johnston Building, Broadway, NoMad, New York, NY. Exact street address of the club not yet publicly disclosed.",
+        "opened": "2028",
+        "closest_hotel": "The Ned NoMad",
+        "closest_hotel_distance": "in the same building",
+        "url": "https://sohomap.cc/houses/soho-house-nomad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.915,
+          41.918
+        ]
+      },
+      "properties": {
+        "name": "Soho Farmhouse Hudson Valley",
+        "slug": "soho-farmhouse-hudson-valley",
+        "status": "announced",
+        "city": "Rhinebeck",
+        "country": "United States",
+        "region": "North America",
+        "address": "Grasmere Estate, just outside the village of Rhinebeck, NY 12572. Exact street address not yet publicly disclosed.",
+        "opened": null,
+        "closest_hotel": "Mirbeau Inn & Spa",
+        "closest_hotel_distance": "14 min walk",
+        "url": "https://sohomap.cc/houses/soho-farmhouse-hudson-valley"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.5513,
+          33.8228
+        ]
+      },
+      "properties": {
+        "name": "Soho Desert House Palm Springs",
+        "slug": "soho-desert-house-palm-springs",
+        "status": "announced",
+        "city": "Palm Springs",
+        "country": "United States",
+        "region": "North America",
+        "address": "Below the San Jacinto Mountains in central Palm Springs, CA, taking in The Willows. Exact address of the club not yet publicly disclosed.",
+        "opened": "2027",
+        "closest_hotel": "Korakia Pensione",
+        "closest_hotel_distance": "5 min walk",
+        "url": "https://sohomap.cc/houses/soho-desert-house-palm-springs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.546,
+          38.413
+        ]
+      },
+      "properties": {
+        "name": "Soho Ranch House Sonoma",
+        "slug": "soho-ranch-house-sonoma",
+        "status": "announced",
+        "city": "Kenwood",
+        "country": "United States",
+        "region": "North America",
+        "address": "Kenwood, Sonoma Valley, CA, off Highway 12. Exact street address not yet publicly disclosed.",
+        "opened": "2027",
+        "closest_hotel": "Kenwood Inn & Spa",
+        "closest_hotel_distance": "20 min walk",
+        "url": "https://sohomap.cc/houses/soho-ranch-house-sonoma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2154,
+          -33.8787
+        ]
+      },
+      "properties": {
+        "name": "Soho House Sydney",
+        "slug": "soho-house-sydney",
+        "status": "announced",
+        "city": "Sydney",
+        "country": "Australia",
+        "region": "Asia Pacific",
+        "address": "256 Crown Street, Darlinghurst NSW 2010, Australia",
+        "opened": "2028",
+        "closest_hotel": "Medusa Hotel Sydney",
+        "closest_hotel_distance": "7 min walk",
+        "url": "https://sohomap.cc/houses/soho-house-sydney"
+      }
+    }
+  ]
+}
