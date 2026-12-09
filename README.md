@@ -4,7 +4,8 @@ An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House 
 
 - **Interactive Map:** https://sohomap.cc
 - **3-Tap Multi-City Trip & Nearby Luxury Stay Planner:** https://sohomap.cc/planner
-- **Live MCP Server (JSON-RPC 2.0 Streamable HTTP):** https://sohomap.cc/api/mcp
+- **Interactive Membership Cost Calculator (Local vs Every House & Under 27):** https://sohomap.cc/membership-cost-calculator
+- **Live MCP Server (JSON-RPC 2.0 Streamable HTTP):** https://sohomap.cc/api/mcp (Official MCP Registry ID: `cc.sohomap/soho-houses-map`, discovery at `https://sohomap.cc/.well-known/mcp.json`)
 - **Hotels Directory (All 58 Clubs):** https://sohomap.cc/hotels
 - **Machine-Readable LLM Handbook:** https://sohomap.cc/llms-full.txt
 
