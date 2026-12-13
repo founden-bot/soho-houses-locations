@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.33"]
+build-backend = "hatchling.build"
+
+[project]
+name = "soho-houses"
+version = "2026.12.1"
+description = "Every Soho House club worldwide as open data (GeoJSON, CSV) and as a local MCP server: all 58 Houses, 2027 city plans and multi-city trips."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Soho Houses Map", email = "hello@sohomap.cc" }]
+keywords = ["soho house", "geojson", "travel", "hotels", "points of interest", "open data", "dataset", "mcp", "model context protocol"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: GIS",
+  "Topic :: Database",
+]
+
+[project.urls]
+Homepage = "https://sohomap.cc/open-data"
+Source = "https://github.com/founden-bot/soho-houses-locations"
+Map = "https://sohomap.cc"
+DOI = "https://doi.org/10.5281/zenodo.25149725"
+
+[project.scripts]
+soho-houses-mcp = "soho_houses.mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/soho_houses"]

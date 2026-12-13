@@ -43,8 +43,10 @@ Connect any MCP-compatible AI assistant to `https://sohomap.cc/api/mcp` (Streama
 `package/mcp.js` is an open-source MCP server (stdio, no dependencies, no network, no keys) that answers from this dataset, so any MCP client can use it offline. From a clone:
 
 ```json
-{ "mcpServers": { "soho-houses": { "command": "node", "args": ["/path/to/soho-houses-locations/package/mcp.js"] } } }
+{ "mcpServers": { "soho-houses": { "command": "npx", "args": ["-y", "soho-houses"] } } }
 ```
+
+That runs the npm package [`soho-houses`](https://www.npmjs.com/package/soho-houses); from a clone, `node package/mcp.js` does the same. The same server in Python is in `python/` (`python -m soho_houses`).
 
 Tools:
 - `search_soho_houses`: Houses by city, country, region, name or amenity, open or announced
@@ -53,7 +55,7 @@ Tools:
 - `get_city_plan`: the 2027 day plans for London, New York, Los Angeles, Barcelona and Miami, with airport arrivals
 - `get_itineraries`: the 12 multi-city 2027 trips between Houses, day by day
 
-It speaks MCP 2026-07-28 (`server/discover`) and the earlier `initialize` versions back to 2024-11-05. Node 18 or later.
+It speaks MCP 2026-07-28 (`server/discover`) and the earlier `initialize` versions back to 2024-11-05. Node 18 or later, or Python 3.9 or later.
 
 ## 2027 City Luxury Stay & Transfer Guides
 
@@ -71,4 +73,4 @@ It speaks MCP 2026-07-28 (`server/discover`) and the earlier `initialize` versio
 
 ## License
 
-Data: Creative Commons Attribution 4.0 International (CC BY 4.0). The MCP server code in `package/` is MIT. Independent directory; not affiliated with Soho House & Co.
+Data: Creative Commons Attribution 4.0 International (CC BY 4.0). The MCP server code in `package/` and `python/` is MIT. Independent directory; not affiliated with Soho House & Co.
