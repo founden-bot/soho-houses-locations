@@ -1,0 +1,1281 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13461,
+          51.51326
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 1,
+        "neighbourhood": "Soho and Mayfair",
+        "base_house": "Soho House 40 Greek Street",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-40-greek-street",
+        "stop_order": 1,
+        "stop": "Berwick Street market",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Berwick Street Market",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14016,
+          51.51383
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 1,
+        "neighbourhood": "Soho and Mayfair",
+        "base_house": "Soho House 40 Greek Street",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-40-greek-street",
+        "stop_order": 2,
+        "stop": "Liberty on Great Marlborough Street",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Liberty London",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14021,
+          51.50902
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 1,
+        "neighbourhood": "Soho and Mayfair",
+        "base_house": "Soho House 40 Greek Street",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-40-greek-street",
+        "stop_order": 3,
+        "stop": "Burlington Arcade and the Royal Academy",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Burlington Arcade",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13974,
+          51.50927
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 1,
+        "neighbourhood": "Soho and Mayfair",
+        "base_house": "Soho House 40 Greek Street",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-40-greek-street",
+        "stop_order": 3,
+        "stop": "Burlington Arcade and the Royal Academy",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Royal Academy of Arts",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12274,
+          51.51198
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 2,
+        "neighbourhood": "The Strand and the South Bank",
+        "base_house": "180 House",
+        "base_house_url": "https://sohomap.cc/houses/180-house",
+        "stop_order": 1,
+        "stop": "Covent Garden",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Covent Garden Market",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11744,
+          51.51169
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 2,
+        "neighbourhood": "The Strand and the South Bank",
+        "base_house": "180 House",
+        "base_house_url": "https://sohomap.cc/houses/180-house",
+        "stop_order": 2,
+        "stop": "Somerset House",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Somerset House",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1167,
+          51.5088
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 2,
+        "neighbourhood": "The Strand and the South Bank",
+        "base_house": "180 House",
+        "base_house_url": "https://sohomap.cc/houses/180-house",
+        "stop_order": 3,
+        "stop": "Waterloo Bridge",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Waterloo Bridge",
+        "suggested_visit": "15m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.09934,
+          51.50743
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 2,
+        "neighbourhood": "The Strand and the South Bank",
+        "base_house": "180 House",
+        "base_house_url": "https://sohomap.cc/houses/180-house",
+        "stop_order": 4,
+        "stop": "Tate Modern along the river path",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Tate Modern",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.06962,
+          51.52922
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 3,
+        "neighbourhood": "Shoreditch and the East End",
+        "base_house": "Shoreditch House",
+        "base_house_url": "https://sohomap.cc/houses/shoreditch-house",
+        "stop_order": 1,
+        "stop": "Columbia Road Flower Market on Sundays",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Columbia Road Flower Market",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0767,
+          51.5243
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 3,
+        "neighbourhood": "Shoreditch and the East End",
+        "base_house": "Shoreditch House",
+        "base_house_url": "https://sohomap.cc/houses/shoreditch-house",
+        "stop_order": 2,
+        "stop": "Redchurch Street",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Redchurch Street",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.07151,
+          51.52311
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 3,
+        "neighbourhood": "Shoreditch and the East End",
+        "base_house": "Shoreditch House",
+        "base_house_url": "https://sohomap.cc/houses/shoreditch-house",
+        "stop_order": 3,
+        "stop": "Brick Lane",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Brick Lane",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.07536,
+          51.5196
+        ]
+      },
+      "properties": {
+        "city": "London",
+        "day": 3,
+        "neighbourhood": "Shoreditch and the East End",
+        "base_house": "Shoreditch House",
+        "base_house_url": "https://sohomap.cc/houses/shoreditch-house",
+        "stop_order": 4,
+        "stop": "Spitalfields Market",
+        "city_plan_url": "https://sohomap.cc/cities/london",
+        "place": "Old Spitalfields Market",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0081,
+          40.7404
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 1,
+        "neighbourhood": "Meatpacking and the West Side",
+        "base_house": "Soho House New York",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-new-york",
+        "stop_order": 1,
+        "stop": "The High Line from Gansevoort Street",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "The High Line (Gansevoort Street entrance)",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.00892,
+          40.73964
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 1,
+        "neighbourhood": "Meatpacking and the West Side",
+        "base_house": "Soho House New York",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-new-york",
+        "stop_order": 2,
+        "stop": "The Whitney Museum",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Whitney Museum of American Art",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.00489,
+          40.74205
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 1,
+        "neighbourhood": "Meatpacking and the West Side",
+        "base_house": "Soho House New York",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-new-york",
+        "stop_order": 3,
+        "stop": "Chelsea Market",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Chelsea Market",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.01245,
+          40.73316
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 1,
+        "neighbourhood": "Meatpacking and the West Side",
+        "base_house": "Soho House New York",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-new-york",
+        "stop_order": 4,
+        "stop": "The Hudson River Park piers",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Pier 45, Hudson River Park",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99284,
+          40.72235
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 2,
+        "neighbourhood": "The Lower East Side",
+        "base_house": "Ludlow House",
+        "base_house_url": "https://sohomap.cc/houses/ludlow-house",
+        "stop_order": 1,
+        "stop": "The New Museum on the Bowery",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "New Museum",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98735,
+          40.72234
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 2,
+        "neighbourhood": "The Lower East Side",
+        "base_house": "Ludlow House",
+        "base_house_url": "https://sohomap.cc/houses/ludlow-house",
+        "stop_order": 2,
+        "stop": "Katz's Delicatessen",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Katz's Delicatessen",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99003,
+          40.71878
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 2,
+        "neighbourhood": "The Lower East Side",
+        "base_house": "Ludlow House",
+        "base_house_url": "https://sohomap.cc/houses/ludlow-house",
+        "stop_order": 3,
+        "stop": "The Tenement Museum on Orchard Street",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Tenement Museum",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98805,
+          40.71792
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 2,
+        "neighbourhood": "The Lower East Side",
+        "base_house": "Ludlow House",
+        "base_house_url": "https://sohomap.cc/houses/ludlow-house",
+        "stop_order": 4,
+        "stop": "Essex Market",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Essex Market",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99627,
+          40.70574
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 3,
+        "neighbourhood": "DUMBO and the Brooklyn Bridge",
+        "base_house": "DUMBO House",
+        "base_house_url": "https://sohomap.cc/houses/dumbo-house",
+        "stop_order": 1,
+        "stop": "The Brooklyn Bridge on foot",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Brooklyn Bridge",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99238,
+          40.70443
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 3,
+        "neighbourhood": "DUMBO and the Brooklyn Bridge",
+        "base_house": "DUMBO House",
+        "base_house_url": "https://sohomap.cc/houses/dumbo-house",
+        "stop_order": 2,
+        "stop": "Jane's Carousel",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Jane's Carousel",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9896,
+          40.70286
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 3,
+        "neighbourhood": "DUMBO and the Brooklyn Bridge",
+        "base_house": "DUMBO House",
+        "base_house_url": "https://sohomap.cc/houses/dumbo-house",
+        "stop_order": 3,
+        "stop": "Washington Street's view of the Manhattan Bridge",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Washington Street, DUMBO",
+        "suggested_visit": "15m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99662,
+          40.70086
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "day": 3,
+        "neighbourhood": "DUMBO and the Brooklyn Bridge",
+        "base_house": "DUMBO House",
+        "base_house_url": "https://sohomap.cc/houses/dumbo-house",
+        "stop_order": 4,
+        "stop": "Brooklyn Bridge Park",
+        "city_plan_url": "https://sohomap.cc/cities/new-york",
+        "place": "Brooklyn Bridge Park",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37992,
+          34.09237
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 1,
+        "neighbourhood": "West Hollywood and the Sunset Strip",
+        "base_house": "Soho House West Hollywood",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-west-hollywood",
+        "stop_order": 1,
+        "stop": "Sunset Plaza on Sunset Boulevard",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Sunset Plaza",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38275,
+          34.08157
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 1,
+        "neighbourhood": "West Hollywood and the Sunset Strip",
+        "base_house": "Soho House West Hollywood",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-west-hollywood",
+        "stop_order": 2,
+        "stop": "Pacific Design Center on Melrose Avenue",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Pacific Design Center",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3722,
+          34.08643
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 1,
+        "neighbourhood": "West Hollywood and the Sunset Strip",
+        "base_house": "Soho House West Hollywood",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-west-hollywood",
+        "stop_order": 3,
+        "stop": "The Schindler House (MAK Center) on Kings Road",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Schindler House (MAK Center)",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37509,
+          34.08362
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 1,
+        "neighbourhood": "West Hollywood and the Sunset Strip",
+        "base_house": "Soho House West Hollywood",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-west-hollywood",
+        "stop_order": 4,
+        "stop": "Melrose Place",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Melrose Place",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.23565,
+          34.03516
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 2,
+        "neighbourhood": "The Downtown Arts District",
+        "base_house": "Soho Warehouse",
+        "base_house_url": "https://sohomap.cc/houses/soho-warehouse",
+        "stop_order": 1,
+        "stop": "ICA LA on East 7th Street",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Institute of Contemporary Art, Los Angeles",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.23465,
+          34.04611
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 2,
+        "neighbourhood": "The Downtown Arts District",
+        "base_house": "Soho Warehouse",
+        "base_house_url": "https://sohomap.cc/houses/soho-warehouse",
+        "stop_order": 2,
+        "stop": "Hauser & Wirth Los Angeles on East 3rd Street",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Hauser & Wirth Los Angeles",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.23894,
+          34.04978
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 2,
+        "neighbourhood": "The Downtown Arts District",
+        "base_house": "Soho Warehouse",
+        "base_house_url": "https://sohomap.cc/houses/soho-warehouse",
+        "stop_order": 3,
+        "stop": "The Geffen Contemporary at MOCA in Little Tokyo",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "The Geffen Contemporary at MOCA",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2488,
+          34.05073
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 2,
+        "neighbourhood": "The Downtown Arts District",
+        "base_house": "Soho Warehouse",
+        "base_house_url": "https://sohomap.cc/houses/soho-warehouse",
+        "stop_order": 4,
+        "stop": "Grand Central Market on South Broadway",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Grand Central Market",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.6761,
+          34.03641
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 3,
+        "neighbourhood": "Malibu and Carbon Beach",
+        "base_house": "Little Beach House Malibu",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-malibu",
+        "stop_order": 1,
+        "stop": "Malibu Pier",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Malibu Pier",
+        "suggested_visit": "45m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.68047,
+          34.03449
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 3,
+        "neighbourhood": "Malibu and Carbon Beach",
+        "base_house": "Little Beach House Malibu",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-malibu",
+        "stop_order": 2,
+        "stop": "Adamson House and Malibu Lagoon Museum",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Adamson House",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.68115,
+          34.03439
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 3,
+        "neighbourhood": "Malibu and Carbon Beach",
+        "base_house": "Little Beach House Malibu",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-malibu",
+        "stop_order": 3,
+        "stop": "Malibu Lagoon State Beach (Surfrider Beach)",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Malibu Lagoon State Beach",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.6865,
+          34.03608
+        ]
+      },
+      "properties": {
+        "city": "Los Angeles",
+        "day": 3,
+        "neighbourhood": "Malibu and Carbon Beach",
+        "base_house": "Little Beach House Malibu",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-malibu",
+        "stop_order": 4,
+        "stop": "Malibu Country Mart",
+        "city_plan_url": "https://sohomap.cc/cities/los-angeles",
+        "place": "Malibu Country Mart",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17526,
+          41.3801
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 1,
+        "neighbourhood": "The Gothic Quarter and the Waterfront",
+        "base_house": "Soho House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-barcelona",
+        "stop_order": 1,
+        "stop": "Plaça Reial",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Plaça Reial",
+        "suggested_visit": "45m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17655,
+          41.38393
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 1,
+        "neighbourhood": "The Gothic Quarter and the Waterfront",
+        "base_house": "Soho House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-barcelona",
+        "stop_order": 2,
+        "stop": "Barcelona Cathedral",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Barcelona Cathedral",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1812,
+          41.3851
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 1,
+        "neighbourhood": "The Gothic Quarter and the Waterfront",
+        "base_house": "Soho House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-barcelona",
+        "stop_order": 3,
+        "stop": "Museu Picasso on Carrer de Montcada",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Museu Picasso",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18625,
+          41.38842
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 1,
+        "neighbourhood": "The Gothic Quarter and the Waterfront",
+        "base_house": "Soho House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/soho-house-barcelona",
+        "stop_order": 4,
+        "stop": "Parc de la Ciutadella",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Parc de la Ciutadella",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13167,
+          41.41245
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 2,
+        "neighbourhood": "Tibidabo and Sarrià",
+        "base_house": "Barcelona Pool House",
+        "base_house_url": "https://sohomap.cc/houses/barcelona-pool-house",
+        "stop_order": 1,
+        "stop": "CosmoCaixa Barcelona",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "CosmoCaixa Barcelona",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12684,
+          41.40956
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 2,
+        "neighbourhood": "Tibidabo and Sarrià",
+        "base_house": "Barcelona Pool House",
+        "base_house_url": "https://sohomap.cc/houses/barcelona-pool-house",
+        "stop_order": 2,
+        "stop": "Gaudí's Torre Bellesguard",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Torre Bellesguard",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11888,
+          41.42206
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 2,
+        "neighbourhood": "Tibidabo and Sarrià",
+        "base_house": "Barcelona Pool House",
+        "base_house_url": "https://sohomap.cc/houses/barcelona-pool-house",
+        "stop_order": 3,
+        "stop": "Temple Expiatori del Sagrat Cor on Tibidabo",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Temple Expiatori del Sagrat Cor",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12167,
+          41.39985
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 2,
+        "neighbourhood": "Tibidabo and Sarrià",
+        "base_house": "Barcelona Pool House",
+        "base_house_url": "https://sohomap.cc/houses/barcelona-pool-house",
+        "stop_order": 4,
+        "stop": "Plaça de Sarrià and old Sarrià",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Plaça de Sarrià",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.79905,
+          41.23184
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 3,
+        "neighbourhood": "Sitges and the Garraf Coast",
+        "base_house": "Little Beach House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-barcelona",
+        "stop_order": 1,
+        "stop": "Passeig Marítim along the seafront",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Passeig Marítim, Sitges",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.81162,
+          41.23465
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 3,
+        "neighbourhood": "Sitges and the Garraf Coast",
+        "base_house": "Little Beach House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-barcelona",
+        "stop_order": 2,
+        "stop": "Church of Sant Bartomeu i Santa Tecla",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Sant Bartomeu i Santa Tecla",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.81282,
+          41.235
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 3,
+        "neighbourhood": "Sitges and the Garraf Coast",
+        "base_house": "Little Beach House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-barcelona",
+        "stop_order": 3,
+        "stop": "Museu del Cau Ferrat",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Museu del Cau Ferrat",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.81246,
+          41.2349
+        ]
+      },
+      "properties": {
+        "city": "Barcelona",
+        "day": 3,
+        "neighbourhood": "Sitges and the Garraf Coast",
+        "base_house": "Little Beach House Barcelona",
+        "base_house_url": "https://sohomap.cc/houses/little-beach-house-barcelona",
+        "stop_order": 4,
+        "stop": "Museu de Maricel",
+        "city_plan_url": "https://sohomap.cc/cities/barcelona",
+        "place": "Museu de Maricel",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.12177,
+          25.81947
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 1,
+        "neighbourhood": "Miami Beach and Mid-Beach",
+        "base_house": "Soho Beach House Miami",
+        "base_house_url": "https://sohomap.cc/houses/soho-beach-house-miami",
+        "stop_order": 1,
+        "stop": "Miami Beach Boardwalk south from Mid-Beach",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Miami Beach Boardwalk",
+        "suggested_visit": "45m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.13015,
+          25.79759
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 1,
+        "neighbourhood": "Miami Beach and Mid-Beach",
+        "base_house": "Soho Beach House Miami",
+        "base_house_url": "https://sohomap.cc/houses/soho-beach-house-miami",
+        "stop_order": 2,
+        "stop": "The Bass Museum of Art on Collins Avenue",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "The Bass Museum of Art",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.13552,
+          25.79567
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 1,
+        "neighbourhood": "Miami Beach and Mid-Beach",
+        "base_house": "Soho Beach House Miami",
+        "base_house_url": "https://sohomap.cc/houses/soho-beach-house-miami",
+        "stop_order": 3,
+        "stop": "Miami Beach Botanical Garden and SoundScape Park",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Miami Beach Botanical Garden",
+        "suggested_visit": "45m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.13344,
+          25.79147
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 1,
+        "neighbourhood": "Miami Beach and Mid-Beach",
+        "base_house": "Soho Beach House Miami",
+        "base_house_url": "https://sohomap.cc/houses/soho-beach-house-miami",
+        "stop_order": 3,
+        "stop": "Miami Beach Botanical Garden and SoundScape Park",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "SoundScape Park",
+        "suggested_visit": "30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.13652,
+          25.7903
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 1,
+        "neighbourhood": "Miami Beach and Mid-Beach",
+        "base_house": "Soho Beach House Miami",
+        "base_house_url": "https://sohomap.cc/houses/soho-beach-house-miami",
+        "stop_order": 4,
+        "stop": "Lincoln Road",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Lincoln Road",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.19966,
+          25.80114
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 2,
+        "neighbourhood": "Wynwood and the Design District",
+        "base_house": "Miami Pool House",
+        "base_house_url": "https://sohomap.cc/houses/miami-pool-house",
+        "stop_order": 1,
+        "stop": "Wynwood Walls",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Wynwood Walls",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.21426,
+          25.7987
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 2,
+        "neighbourhood": "Wynwood and the Design District",
+        "base_house": "Miami Pool House",
+        "base_house_url": "https://sohomap.cc/houses/miami-pool-house",
+        "stop_order": 2,
+        "stop": "Rubell Museum",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Rubell Museum",
+        "suggested_visit": "1h30m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1943,
+          25.81436
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 2,
+        "neighbourhood": "Wynwood and the Design District",
+        "base_house": "Miami Pool House",
+        "base_house_url": "https://sohomap.cc/houses/miami-pool-house",
+        "stop_order": 3,
+        "stop": "Institute of Contemporary Art, Miami (ICA Miami)",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Institute of Contemporary Art, Miami",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.19188,
+          25.81201
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 2,
+        "neighbourhood": "Wynwood and the Design District",
+        "base_house": "Miami Pool House",
+        "base_house_url": "https://sohomap.cc/houses/miami-pool-house",
+        "stop_order": 4,
+        "stop": "Miami Design District and Pérez Art Museum Miami",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Miami Design District",
+        "suggested_visit": "1h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.18634,
+          25.78603
+        ]
+      },
+      "properties": {
+        "city": "Miami",
+        "day": 2,
+        "neighbourhood": "Wynwood and the Design District",
+        "base_house": "Miami Pool House",
+        "base_house_url": "https://sohomap.cc/houses/miami-pool-house",
+        "stop_order": 4,
+        "stop": "Miami Design District and Pérez Art Museum Miami",
+        "city_plan_url": "https://sohomap.cc/cities/miami",
+        "place": "Pérez Art Museum Miami",
+        "suggested_visit": "1h30m"
+      }
+    }
+  ]
+}

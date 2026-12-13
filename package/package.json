@@ -1,0 +1,43 @@
+{
+  "name": "soho-houses",
+  "version": "2026.12.1",
+  "description": "Every Soho House club worldwide as open data (GeoJSON, CSV) and as a local MCP server: locations, status and addresses of all 58 Houses, plus 2027 city plans and multi-city itineraries.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "mcp.js",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "soho house",
+    "geojson",
+    "travel",
+    "hotels",
+    "points of interest",
+    "open data",
+    "dataset",
+    "members clubs",
+    "mcp",
+    "model context protocol",
+    "mcp server"
+  ],
+  "homepage": "https://sohomap.cc/open-data",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/founden-bot/soho-houses-locations.git"
+  },
+  "license": "MIT AND CC-BY-4.0",
+  "author": "Soho Houses Map (https://sohomap.cc)",
+  "bin": {
+    "soho-houses": "mcp.js",
+    "soho-houses-mcp": "mcp.js"
+  },
+  "mcpName": "cc.sohomap/soho-houses-map",
+  "engines": {
+    "node": ">=18"
+  }
+}

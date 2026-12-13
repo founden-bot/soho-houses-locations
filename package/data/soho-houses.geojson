@@ -1,0 +1,1223 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5683,
+          13.7385
+        ]
+      },
+      "properties": {
+        "name": "Soho House Bangkok",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "region": "Asia Pacific",
+        "status": "open",
+        "opened": "2023",
+        "address": "267 Soi Sukhumvit 31, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand",
+        "amenities": "12m outdoor pool; Pool garden; House Kitchen restaurant; Three bars; Wellness studio; Event space",
+        "url": "https://sohomap.cc/houses/soho-house-bangkok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1475,
+          22.2868
+        ]
+      },
+      "properties": {
+        "name": "Soho House Hong Kong",
+        "city": "Hong Kong",
+        "country": "China",
+        "region": "Asia Pacific",
+        "status": "open",
+        "opened": "2019",
+        "address": "33 Des Voeux Road West, Sheung Wan, Hong Kong",
+        "amenities": "Rooftop pool; Swim-up bar; Screening room; Gym; Soho Works; Cowshed products",
+        "url": "https://sohomap.cc/houses/soho-house-hong-kong"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.82729,
+          19.09016
+        ]
+      },
+      "properties": {
+        "name": "Soho House Mumbai",
+        "city": "Mumbai",
+        "country": "India",
+        "region": "Asia Pacific",
+        "status": "open",
+        "opened": "2018",
+        "address": "16 Juhu Tara Road, Santacruz West, Mumbai 400049, India",
+        "amenities": "Rooftop pool; Screening room; Cowshed spa; Gym; Two restaurants; 38 bedrooms",
+        "url": "https://sohomap.cc/houses/soho-house-mumbai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.714715,
+          35.667018
+        ]
+      },
+      "properties": {
+        "name": "Soho House Tokyo",
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": "Asia Pacific",
+        "status": "open",
+        "opened": "2026",
+        "address": "Omotesando Grid Tower, 3-8-35 Minami-Aoyama, Minato City, Tokyo 107-0062, Japan",
+        "amenities": "Rooftop pool; 42 bedrooms; Wellness studio; Restaurant and bar; Sushi counter; Club lounge",
+        "url": "https://sohomap.cc/houses/soho-house-tokyo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8892,
+          52.37205
+        ]
+      },
+      "properties": {
+        "name": "Soho House Amsterdam",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2018",
+        "address": "Spuistraat 210, 1012 VT Amsterdam, Netherlands",
+        "amenities": "Rooftop pool; Cowshed spa; Screening room; Gym; Cecconi's restaurant; 79 bedrooms",
+        "url": "https://sohomap.cc/houses/soho-house-amsterdam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1793,
+          41.3782
+        ]
+      },
+      "properties": {
+        "name": "Soho House Barcelona",
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2016",
+        "address": "Plaça del Duc de Medinaceli 4, 08002 Barcelona, Spain",
+        "amenities": "Rooftop pool; Cowshed spa; Screening room; Cecconi's restaurant; Gym & spin studio; Speakeasy bar",
+        "url": "https://sohomap.cc/houses/soho-house-barcelona"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13509,
+          41.41256
+        ]
+      },
+      "properties": {
+        "name": "Barcelona Pool House",
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2025",
+        "address": "Avinguda del Tibidabo 23-25, 08022 Barcelona, Spain",
+        "amenities": "14m swimming pool; Soho Health Club spa; Gym; Mediterranean restaurant; Pen Yen Japanese; Landscaped gardens",
+        "url": "https://sohomap.cc/houses/barcelona-pool-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.41547,
+          52.5276
+        ]
+      },
+      "properties": {
+        "name": "Soho House Berlin",
+        "city": "Berlin",
+        "country": "Germany",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2010",
+        "address": "Torstraße 1, 10119 Berlin, Germany",
+        "amenities": "Rooftop pool; Cowshed spa; Hammam; Screening room; Gym; Cecconi's restaurant",
+        "url": "https://sohomap.cc/houses/soho-house-berlin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59192,
+          55.6778
+        ]
+      },
+      "properties": {
+        "name": "Soho House Copenhagen",
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2022",
+        "address": "Havnegade 44, 1058 Copenhagen, Denmark",
+        "amenities": "Rooftop pool; Gym; Wellness studio; Restaurant; Waterfront terrace; Event spaces",
+        "url": "https://sohomap.cc/houses/soho-house-copenhagen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.9045,
+          41.2547
+        ]
+      },
+      "properties": {
+        "name": "Little Beach House Barcelona",
+        "city": "Garraf",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2018",
+        "address": "Carrer Mirador del Port, 1, 08871 Garraf, Barcelona, Spain",
+        "amenities": "Beachfront location; Rooftop terrace; Cowshed spa; Restaurant; 17 bedrooms; Sun loungers",
+        "url": "https://sohomap.cc/houses/little-beach-house-barcelona"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9745,
+          41.0305
+        ]
+      },
+      "properties": {
+        "name": "Soho House Istanbul",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2015",
+        "address": "Meşrutiyet Caddesi 56, 34430 Beyoğlu, Istanbul, Turkey",
+        "amenities": "Two rooftop pools; Cowshed spa; Turkish hammam; Screening room; Cecconi's restaurant; Gym",
+        "url": "https://sohomap.cc/houses/soho-house-istanbul"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3508,
+          37.4116
+        ]
+      },
+      "properties": {
+        "name": "Soho Roc House",
+        "city": "Mykonos",
+        "country": "Greece",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2020",
+        "address": "Paraga Beach, 846 00 Mykonos, Greece",
+        "amenities": "Pool and veranda; Cowshed spa; Outdoor gym; Beach access; Mediterranean restaurant; Scorpios beach club",
+        "url": "https://sohomap.cc/houses/soho-roc-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.33245,
+          48.87971
+        ]
+      },
+      "properties": {
+        "name": "Soho House Paris",
+        "city": "Paris",
+        "country": "France",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2021",
+        "address": "45 Rue la Bruyère, 75009 Paris, France",
+        "amenities": "Rooftop plunge pool; Restaurant and bar; Gym with sauna and hammam; 36 bedrooms; Cabaret event space; French art collection",
+        "url": "https://sohomap.cc/houses/soho-house-paris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51446,
+          41.90045
+        ]
+      },
+      "properties": {
+        "name": "Soho House Rome",
+        "city": "Rome",
+        "country": "Italy",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2021",
+        "address": "Via Cesare de Lollis 14, 00185 Rome, Italy",
+        "amenities": "Rooftop pool; Cecconi's restaurant; Cowshed spa; Two-floor gym; Screening room; Bedrooms",
+        "url": "https://sohomap.cc/houses/soho-house-rome"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4258,
+          38.9989
+        ]
+      },
+      "properties": {
+        "name": "Soho Farmhouse Ibiza",
+        "city": "Santa Gertrudis de Fruitera, Ibiza",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2025",
+        "address": "Camino Viejo de Sant Mateu, s/n, 07814 Santa Gertrudis de Fruitera, Ibiza, Balearic Islands, Spain",
+        "amenities": "Two pools; Farm-to-table restaurant; Wellness spa; Gym; 14 bedrooms; Olive grove estate",
+        "url": "https://sohomap.cc/houses/soho-farmhouse-ibiza"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0775,
+          59.33667
+        ]
+      },
+      "properties": {
+        "name": "Soho House Stockholm",
+        "city": "Stockholm",
+        "country": "Sweden",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2022",
+        "address": "Majorsgatan 7, 114 47 Stockholm, Sweden",
+        "amenities": "Cecconi's restaurant; Mezzanine lounge; Library; Courtyard terrace; Events programme; Cocktail bar",
+        "url": "https://sohomap.cc/houses/soho-house-stockholm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7527,
+          32.0538
+        ]
+      },
+      "properties": {
+        "name": "Soho House Tel Aviv, Jaffa",
+        "city": "Tel Aviv-Jaffa",
+        "country": "Israel",
+        "region": "Europe & Middle East",
+        "status": "open",
+        "opened": "2021",
+        "address": "27 Yefet Street, Jaffa, Tel Aviv-Yafo 6813005, Israel",
+        "amenities": "Pool; Poolside bar; Olive-tree garden; Restaurant; 24 bedrooms; Wellness studio",
+        "url": "https://sohomap.cc/houses/soho-house-tel-aviv-jaffa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.32708,
+          12.70484
+        ]
+      },
+      "properties": {
+        "name": "Soho Beach House Canouan",
+        "city": "Canouan",
+        "country": "Saint Vincent and the Grenadines",
+        "region": "Latin America & Caribbean",
+        "status": "open",
+        "opened": "2021",
+        "address": "Grand Bay, Charlestown, Canouan Island, VC0450, Saint Vincent and the Grenadines",
+        "amenities": "Beachfront; Swimming pool; Cowshed spa; Gym; Restaurant; Sun terrace",
+        "url": "https://sohomap.cc/houses/soho-beach-house-canouan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.65306,
+          -23.56083
+        ]
+      },
+      "properties": {
+        "name": "Soho House São Paulo",
+        "city": "São Paulo",
+        "country": "Brazil",
+        "region": "Latin America & Caribbean",
+        "status": "open",
+        "opened": "2024",
+        "address": "Rua São Carlos do Pinhal 764, Bela Vista, São Paulo, SP 01333-000, Brazil",
+        "amenities": "Rooftop pool; Spa; Gym; Restaurant; 32 bedrooms; Members' club",
+        "url": "https://sohomap.cc/houses/soho-house-sao-paulo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7477,
+          30.2545
+        ]
+      },
+      "properties": {
+        "name": "Soho House Austin",
+        "city": "Austin",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2021",
+        "address": "1011 S Congress Ave, Building 2, Suite 100, Austin, TX 78704",
+        "amenities": "Rooftop pool; Screening room; Restaurant; Rooftop bar; Terrace; 46 bedrooms",
+        "url": "https://sohomap.cc/houses/soho-house-austin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9886,
+          40.7033
+        ]
+      },
+      "properties": {
+        "name": "DUMBO House",
+        "city": "Brooklyn",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2018",
+        "address": "55 Water Street, Empire Stores, Brooklyn, NY 11201",
+        "amenities": "Rooftop pool; Sun deck; Restaurant; Club bar; Library; Waterfront terrace",
+        "url": "https://sohomap.cc/houses/dumbo-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.64838,
+          41.88387
+        ]
+      },
+      "properties": {
+        "name": "Soho House Chicago",
+        "city": "Chicago",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2014",
+        "address": "113-125 North Green Street, Chicago, IL 60607",
+        "amenities": "Rooftop pool; Screening room; Cowshed spa; Gym; 40 bedrooms; Restaurant",
+        "url": "https://sohomap.cc/houses/soho-house-chicago"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3926,
+          34.0898
+        ]
+      },
+      "properties": {
+        "name": "Soho House West Hollywood",
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2010",
+        "address": "9200 Sunset Boulevard, West Hollywood, CA 90069",
+        "amenities": "Rooftop garden and terrace; 50-seat screening room; Restaurant; Courtyard bar and library; Cowshed products",
+        "url": "https://sohomap.cc/houses/soho-house-west-hollywood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2297,
+          34.0314
+        ]
+      },
+      "properties": {
+        "name": "Soho Warehouse",
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2019",
+        "address": "1000 S Santa Fe Ave, Los Angeles, CA 90021",
+        "amenities": "Rooftop pool; Cowshed spa; Screening room; Gym; Restaurant; Bedrooms",
+        "url": "https://sohomap.cc/houses/soho-warehouse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.6693,
+          34.0388
+        ]
+      },
+      "properties": {
+        "name": "Little Beach House Malibu",
+        "city": "Malibu",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2016",
+        "address": "22716 Pacific Coast Highway, Malibu, CA 90265",
+        "amenities": "Oceanfront dining; Beachfront bar; Outdoor terraces; Direct beach access; Changing rooms",
+        "url": "https://sohomap.cc/houses/little-beach-house-malibu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1538,
+          19.4312
+        ]
+      },
+      "properties": {
+        "name": "Soho House Mexico City",
+        "city": "Mexico City",
+        "country": "Mexico",
+        "region": "North America",
+        "status": "open",
+        "opened": "2023",
+        "address": "Calle Versalles 28, Colonia Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX, Mexico",
+        "amenities": "Outdoor pool; Restaurant; Open-air gym; Padel courts; Bedrooms; Bars and lounges",
+        "url": "https://sohomap.cc/houses/soho-house-mexico-city"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1925,
+          25.8016
+        ]
+      },
+      "properties": {
+        "name": "Miami Pool House",
+        "city": "Miami",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2022",
+        "address": "105-107 NE 25th Street, Miami, FL 33137",
+        "amenities": "Outdoor pool; Terrace restaurant; Cottage bar; Workspaces; Club lounge",
+        "url": "https://sohomap.cc/houses/miami-pool-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1223,
+          25.81588
+        ]
+      },
+      "properties": {
+        "name": "Soho Beach House Miami",
+        "city": "Miami Beach",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2010",
+        "address": "4385 Collins Avenue, Miami Beach, FL 33140, United States",
+        "amenities": "Beachfront; Two pools; Cowshed spa; Screening room; Cecconi's restaurant; Gym",
+        "url": "https://sohomap.cc/houses/soho-beach-house-miami"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.76921,
+          36.14326
+        ]
+      },
+      "properties": {
+        "name": "Soho House Nashville",
+        "city": "Nashville",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2022",
+        "address": "500 Houston Street, Nashville, TN 37203",
+        "amenities": "Rooftop pool; Screening room; Gym and sauna; 47 bedrooms; Live music venue; Restaurant",
+        "url": "https://sohomap.cc/houses/soho-house-nashville"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.00592,
+          40.74064
+        ]
+      },
+      "properties": {
+        "name": "Soho House New York",
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2003",
+        "address": "29-35 Ninth Avenue, New York, NY 10014",
+        "amenities": "Rooftop pool; Screening room; Cowshed spa; Restaurant; Club bar; Hotel rooms",
+        "url": "https://sohomap.cc/houses/soho-house-new-york"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9874,
+          40.7211
+        ]
+      },
+      "properties": {
+        "name": "Ludlow House",
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2016",
+        "address": "139 Ludlow Street, New York, NY 10002",
+        "amenities": "Rooftop restaurant; Screening room; Living Room bar; Cafe; Health club; Event spaces",
+        "url": "https://sohomap.cc/houses/ludlow-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.65515,
+          45.521
+        ]
+      },
+      "properties": {
+        "name": "Soho House Portland",
+        "city": "Portland",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2024",
+        "address": "1025 SE Pine St, Portland, OR 97214",
+        "amenities": "Rooftop infinity pool; Two-story gym; Steam and sauna; Restaurant; Music and events room; Rooftop terrace",
+        "url": "https://sohomap.cc/houses/soho-house-portland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3864,
+          43.6489
+        ]
+      },
+      "properties": {
+        "name": "Soho House Toronto",
+        "city": "Toronto",
+        "country": "Canada",
+        "region": "North America",
+        "status": "open",
+        "opened": "2012",
+        "address": "192 Adelaide Street West, Toronto, ON M5H 0A4",
+        "amenities": "Screening room; Cowshed spa; Restaurant; Bars; Gym; Pool access",
+        "url": "https://sohomap.cc/houses/soho-house-toronto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37546,
+          34.09078
+        ]
+      },
+      "properties": {
+        "name": "Soho House Holloway",
+        "city": "West Hollywood",
+        "country": "United States",
+        "region": "North America",
+        "status": "open",
+        "opened": "2022",
+        "address": "8465 Holloway Drive, West Hollywood, CA 90069",
+        "amenities": "Rooftop terrace; Restaurant; Courtyard bar; Library; 34 bedrooms; LA art collection",
+        "url": "https://sohomap.cc/houses/soho-house-holloway"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1353,
+          50.8196
+        ]
+      },
+      "properties": {
+        "name": "Brighton Beach House",
+        "city": "Brighton",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2022",
+        "address": "The Terraces, Madeira Drive, Brighton BN2 1AY, United Kingdom",
+        "amenities": "Rooftop terrace pool; Sea-view gym; Club Cecconi's restaurant; Co-working space; Sauna and steam room; Art collection",
+        "url": "https://sohomap.cc/houses/brighton-beach-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.42508,
+          51.25797
+        ]
+      },
+      "properties": {
+        "name": "Babington House",
+        "city": "Frome",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "1998",
+        "address": "Babington, Frome, Somerset, BA11 3RW, United Kingdom",
+        "amenities": "Outdoor pool; Indoor pool; Cowshed spa; 45-seat cinema; Tennis and padel courts; Gym",
+        "url": "https://sohomap.cc/houses/babington-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.42251,
+          51.93916
+        ]
+      },
+      "properties": {
+        "name": "Soho Farmhouse",
+        "city": "Great Tew, Oxfordshire",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2015",
+        "address": "Great Tew, Chipping Norton, OX7 4JS, United Kingdom",
+        "amenities": "Cowshed spa; Screening room; Boating lake; Outdoor pool; Gym; Stables",
+        "url": "https://sohomap.cc/houses/soho-farmhouse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1306,
+          51.5133
+        ]
+      },
+      "properties": {
+        "name": "Soho House 40 Greek Street",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "1995",
+        "address": "40 Greek Street, London W1D 4EB",
+        "amenities": "Circle Bar; House restaurant; Roof terrace; Club rooms; Private event spaces",
+        "url": "https://sohomap.cc/houses/soho-house-40-greek-street"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.07642,
+          51.52374
+        ]
+      },
+      "properties": {
+        "name": "Shoreditch House",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2007",
+        "address": "1 Ebor Street, Tea Building, Shoreditch, London E1 6AW, United Kingdom",
+        "amenities": "Rooftop pool; Cowshed spa; Gym; Bowling alley; Restaurant; Bedrooms",
+        "url": "https://sohomap.cc/houses/shoreditch-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13299,
+          51.5139
+        ]
+      },
+      "properties": {
+        "name": "Soho House 76 Dean Street",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2015",
+        "address": "76 Dean Street, Soho, London W1D 3SQ, United Kingdom",
+        "amenities": "Screening room; Two restaurants; Bedrooms; Health club; Courtyard; Terrace",
+        "url": "https://sohomap.cc/houses/soho-house-76-dean-street"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2263,
+          51.5099
+        ]
+      },
+      "properties": {
+        "name": "White City House",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2017",
+        "address": "101 Wood Lane, White City, London W12 7FR, United Kingdom",
+        "amenities": "Rooftop pool; Cinema; Screening room; Gym; Indoor pool; Hotel bedrooms",
+        "url": "https://sohomap.cc/houses/white-city-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1149,
+          51.5125
+        ]
+      },
+      "properties": {
+        "name": "180 House",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2021",
+        "address": "180 Strand, London WC2R 1EA, United Kingdom",
+        "amenities": "Rooftop pool; Restaurant; Two bars; Gym and fitness studio; Art collection; Co-working",
+        "url": "https://sohomap.cc/houses/180-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.205,
+          51.5155
+        ]
+      },
+      "properties": {
+        "name": "Electric House",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2001",
+        "address": "191 Portobello Road, Notting Hill, London W11 2ED, United Kingdom",
+        "amenities": "Screening room; Restaurant; Bar; Private event spaces; Health club; Workspace",
+        "url": "https://sohomap.cc/houses/electric-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2547,
+          51.4929
+        ]
+      },
+      "properties": {
+        "name": "High Road House",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2006",
+        "address": "162-170 Chiswick High Road, Chiswick, London W4 1PR, United Kingdom",
+        "amenities": "14 bedrooms; High Road Brasserie; Cowshed spa; Members' club lounge; Games room; British art collection",
+        "url": "https://sohomap.cc/houses/high-road-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1469,
+          51.5071
+        ]
+      },
+      "properties": {
+        "name": "Little House Mayfair",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2012",
+        "address": "2 Queen Street, Mayfair, London W1J 5PA, United Kingdom",
+        "amenities": "Salon bar; Dining booths; Drawing room; Live piano; Art collection",
+        "url": "https://sohomap.cc/houses/little-house-mayfair"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1508,
+          51.4447
+        ]
+      },
+      "properties": {
+        "name": "Little House Balham",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2022",
+        "address": "15-19 Bedford Hill, Balham, London SW12 9DS",
+        "amenities": "Cecconi's restaurant; Cocktail bar; Members lounge; Mezzanine snug; Pavement seating; Co-working by day",
+        "url": "https://sohomap.cc/houses/little-house-balham"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1457,
+          51.5126
+        ]
+      },
+      "properties": {
+        "name": "Soho Mews House",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2024",
+        "address": "8 Lancashire Court, Mayfair, London W1S 1EY, United Kingdom",
+        "amenities": "Members club; Restaurant; Cocktail bar; Courtyard terrace; Private dining",
+        "url": "https://sohomap.cc/houses/soho-mews-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.25581,
+          53.47888
+        ]
+      },
+      "properties": {
+        "name": "Soho House Manchester",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2025",
+        "address": "Old Granada Studios, Atherton Street (off Quay Street), Manchester M3 4FB, United Kingdom",
+        "amenities": "Rooftop pool; 22 bedrooms; Health club & gym; Reformer Pilates; Late-night bar & live music; Restaurant",
+        "url": "https://sohomap.cc/houses/soho-house-manchester"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6725,
+          51.49
+        ]
+      },
+      "properties": {
+        "name": "River House",
+        "city": "Windsor",
+        "country": "United Kingdom",
+        "region": "UK & Ireland",
+        "status": "open",
+        "opened": "2024",
+        "address": "Windsor Road, Water Oakley, Windsor SL4 5UR, United Kingdom",
+        "amenities": "Riverside restaurant; Outdoor terrace; Boat hire; Fire pits; Garden grounds; Alfresco dining",
+        "url": "https://sohomap.cc/houses/river-house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6948,
+          40.4244
+        ]
+      },
+      "properties": {
+        "name": "Soho House Madrid",
+        "city": "Madrid",
+        "country": "Spain",
+        "region": "Europe & Middle East",
+        "status": "announced",
+        "opened": "",
+        "address": "Chueca district (near the Church of Santa Barbara / Plaza de Santa Barbara), Madrid, Spain. Exact street address not yet publicly disclosed.",
+        "amenities": "Rooftop pool; Gym; Restaurant; Members club; Courtyard; Bar",
+        "url": "https://sohomap.cc/houses/soho-house-madrid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2017,
+          45.4659
+        ]
+      },
+      "properties": {
+        "name": "Soho House Milan",
+        "city": "Milan",
+        "country": "Italy",
+        "region": "Europe & Middle East",
+        "status": "announced",
+        "opened": "2028",
+        "address": "Via Pietro Mascagni 8, 20122 Milan, Italy",
+        "amenities": "Rooftop pool; Rooftop terrace; 50+ bedrooms; Courtyard; Gym; Members club",
+        "url": "https://sohomap.cc/houses/soho-house-milan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.8255,
+          22.9047
+        ]
+      },
+      "properties": {
+        "name": "Soho House Los Cabos",
+        "city": "Los Cabos",
+        "country": "Mexico",
+        "region": "North America",
+        "status": "announced",
+        "opened": "",
+        "address": "Carretera Transpeninsular KM 10.3, Cabo del Sol, 23410 Cabo San Lucas, Baja California Sur, Mexico",
+        "amenities": "Beach club; 50m oceanfront pool; Cecconi's Costiera; Cabaret bar; Soho Health Club spa; Gym",
+        "url": "https://sohomap.cc/houses/soho-house-los-cabos"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4695,
+          33.9915
+        ]
+      },
+      "properties": {
+        "name": "Soho House Venice Beach",
+        "city": "Los Angeles",
+        "country": "United States",
+        "region": "North America",
+        "status": "announced",
+        "opened": "2027",
+        "address": "Venice, Los Angeles, CA, steps from Abbot Kinney Boulevard. Exact street address not yet publicly disclosed.",
+        "amenities": "Rooftop terrace; Soho Health Club; Hammam & sauna; Cold plunge; Cryotherapy; Movement studio",
+        "url": "https://sohomap.cc/houses/soho-house-venice-beach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9887,
+          40.7459
+        ]
+      },
+      "properties": {
+        "name": "Soho House NoMad",
+        "city": "New York",
+        "country": "United States",
+        "region": "North America",
+        "status": "announced",
+        "opened": "2028",
+        "address": "The Johnston Building, Broadway, NoMad, New York, NY. Exact street address of the club not yet publicly disclosed.",
+        "amenities": "Gym; Outdoor terrace; Restaurant; Live entertainment; Members club",
+        "url": "https://sohomap.cc/houses/soho-house-nomad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.915,
+          41.918
+        ]
+      },
+      "properties": {
+        "name": "Soho Farmhouse Hudson Valley",
+        "city": "Rhinebeck",
+        "country": "United States",
+        "region": "North America",
+        "status": "announced",
+        "opened": "",
+        "address": "Grasmere Estate, just outside the village of Rhinebeck, NY 12572. Exact street address not yet publicly disclosed.",
+        "amenities": "Countryside retreat; Bedrooms; Restaurants & bars; Spa & wellness; Hiking & cycling; Historic manor house",
+        "url": "https://sohomap.cc/houses/soho-farmhouse-hudson-valley"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.5513,
+          33.8228
+        ]
+      },
+      "properties": {
+        "name": "Soho Desert House Palm Springs",
+        "city": "Palm Springs",
+        "country": "United States",
+        "region": "North America",
+        "status": "announced",
+        "opened": "2027",
+        "address": "Below the San Jacinto Mountains in central Palm Springs, CA, taking in The Willows. Exact address of the club not yet publicly disclosed.",
+        "amenities": "185ft pool; 17 bedrooms; Soho Health Club; Mountain views; Members club",
+        "url": "https://sohomap.cc/houses/soho-desert-house-palm-springs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.546,
+          38.413
+        ]
+      },
+      "properties": {
+        "name": "Soho Ranch House Sonoma",
+        "city": "Kenwood",
+        "country": "United States",
+        "region": "North America",
+        "status": "announced",
+        "opened": "2027",
+        "address": "Kenwood, Sonoma Valley, CA, off Highway 12. Exact street address not yet publicly disclosed.",
+        "amenities": "50 cottages & villas; Vineyards; Two pools; Soho Health Club; Restaurants; Courtyard",
+        "url": "https://sohomap.cc/houses/soho-ranch-house-sonoma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2154,
+          -33.8787
+        ]
+      },
+      "properties": {
+        "name": "Soho House Sydney",
+        "city": "Sydney",
+        "country": "Australia",
+        "region": "Asia Pacific",
+        "status": "announced",
+        "opened": "2028",
+        "address": "256 Crown Street, Darlinghurst NSW 2010, Australia",
+        "amenities": "Members club; Restaurant; Bar; Outdoor terrace",
+        "url": "https://sohomap.cc/houses/soho-house-sydney"
+      }
+    }
+  ]
+}

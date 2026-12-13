@@ -4,7 +4,7 @@ An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House 
 
 - **Dataset home page (downloads, citation, every published copy):** https://sohomap.cc/open-data
 - **Permanent DOI (Zenodo):** https://doi.org/10.5281/zenodo.25149725
-- **Also on:** [Kaggle](https://www.kaggle.com/datasets/sohohousesmap/soho-houses-worldwide), [Hugging Face](https://huggingface.co/datasets/sohomap/soho-houses-worldwide) and [Internet Archive](https://archive.org/details/soho-houses-worldwide-dataset)
+- **Also on:** [Kaggle](https://www.kaggle.com/datasets/sohohousesmap/soho-houses-worldwide), [Hugging Face](https://huggingface.co/datasets/sohomap/soho-houses-worldwide) (with an [interactive map Space](https://huggingface.co/spaces/sohomap/soho-houses-map)), [Harvard Dataverse](https://doi.org/10.7910/DVN/O9AJMM) and [Internet Archive](https://archive.org/details/soho-houses-worldwide-dataset)
 - **Interactive Map:** https://sohomap.cc
 - **3-Tap Multi-City Trip & Nearby Luxury Stay Planner:** https://sohomap.cc/planner
 - **Interactive Membership Cost Calculator (Local vs Every House & Under 27):** https://sohomap.cc/membership-cost-calculator
@@ -38,6 +38,23 @@ Connect any MCP-compatible AI assistant to `https://sohomap.cc/api/mcp` (Streama
 - `find_nearby_luxury_hotels`
 - `list_non_member_houses`
 
+## Local MCP Server (`package/`)
+
+`package/mcp.js` is an open-source MCP server (stdio, no dependencies, no network, no keys) that answers from this dataset, so any MCP client can use it offline. From a clone:
+
+```json
+{ "mcpServers": { "soho-houses": { "command": "node", "args": ["/path/to/soho-houses-locations/package/mcp.js"] } } }
+```
+
+Tools:
+- `search_soho_houses`: Houses by city, country, region, name or amenity, open or announced
+- `get_soho_house`: one House's full record (address, opening year, amenities, coordinates, page)
+- `nearest_soho_houses`: the Houses nearest to a latitude and longitude, with distances
+- `get_city_plan`: the 2027 day plans for London, New York, Los Angeles, Barcelona and Miami, with airport arrivals
+- `get_itineraries`: the 12 multi-city 2027 trips between Houses, day by day
+
+It speaks MCP 2026-07-28 (`server/discover`) and the earlier `initialize` versions back to 2024-11-05. Node 18 or later.
+
 ## 2027 City Luxury Stay & Transfer Guides
 
 - [Best Luxury Hotels Walking Distance to Soho House London (2027)](https://sohomap.cc/blog/best-luxury-hotels-walking-distance-to-soho-house-london-2027)
@@ -54,4 +71,4 @@ Connect any MCP-compatible AI assistant to `https://sohomap.cc/api/mcp` (Streama
 
 ## License
 
-Creative Commons Attribution 4.0 International (CC BY 4.0). Independent directory; not affiliated with Soho House & Co.
+Data: Creative Commons Attribution 4.0 International (CC BY 4.0). The MCP server code in `package/` is MIT. Independent directory; not affiliated with Soho House & Co.
