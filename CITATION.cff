@@ -4,6 +4,7 @@ title: "Soho Houses Worldwide and Private Members Clubs Dataset (2026)"
 version: "2026.12.0"
 date-released: "2026-12-04"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25149726"
 url: "https://sohomap.cc"
 repository-code: "https://github.com/founden-bot/soho-houses-locations"
 authors:
