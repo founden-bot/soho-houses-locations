@@ -24,6 +24,10 @@ An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House 
 | `soho-houses.geojson` | GeoJSON | 58 | RFC 7946 point layer of all 58 Soho Houses |
 | `soho-houses-membership-prices-2026.csv` | CSV | 48 | Membership pricing by House |
 | `private-members-clubs-alternatives.csv` | CSV | 49 | Private members' clubs alternatives across major cities |
+| `soho-house-city-plans.csv` | CSV | 59 | 2027 neighbourhood day plans around the Houses of London, New York, Los Angeles, Barcelona and Miami: the places to walk to each day, coordinates and suggested visit length |
+| `soho-house-city-plans.geojson` | GeoJSON | 58 | The same places as an RFC 7946 point layer |
+| `soho-house-city-arrivals.csv` | CSV | 8 | How to reach the Houses from each airport of those five cities |
+| `soho-house-itineraries.csv` | CSV | 51 | 12 multi-city 2027 trips between Houses, one row per day, with the transfer between them |
 
 ## Live MCP Server for AI Agents (`/api/mcp`)
 
