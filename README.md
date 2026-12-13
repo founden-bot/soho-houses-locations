@@ -38,15 +38,15 @@ Connect any MCP-compatible AI assistant to `https://sohomap.cc/api/mcp` (Streama
 - `find_nearby_luxury_hotels`
 - `list_non_member_houses`
 
-## Local MCP Server (`package/`)
+## Local MCP Server (`package/`, npm and PyPI)
 
-`package/mcp.js` is an open-source MCP server (stdio, no dependencies, no network, no keys) that answers from this dataset, so any MCP client can use it offline. From a clone:
+`package/mcp.js` is an open-source MCP server (stdio, no dependencies, no network, no keys) that answers from this dataset, so any MCP client can use it offline. It ships as the npm package [`soho-houses`](https://www.npmjs.com/package/soho-houses), and the same server in Python (`python/`) as the PyPI package [`soho-houses`](https://pypi.org/project/soho-houses/):
 
 ```json
 { "mcpServers": { "soho-houses": { "command": "npx", "args": ["-y", "soho-houses"] } } }
 ```
 
-That runs the npm package [`soho-houses`](https://www.npmjs.com/package/soho-houses); from a clone, `node package/mcp.js` does the same. The same server in Python is in `python/` (`python -m soho_houses`).
+or `"command": "uvx", "args": ["--from", "soho-houses", "soho-houses-mcp"]`, or from a clone `node package/mcp.js`.
 
 Tools:
 - `search_soho_houses`: Houses by city, country, region, name or amenity, open or announced
