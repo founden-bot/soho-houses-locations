@@ -3,6 +3,7 @@
 An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House clubs worldwide** (open and 2027-2028 announced openings), bedroom access rules, 2026-2027 membership pricing, walking-distance luxury hotels for non-members and overflow travelers, and airport transfer / car hire logistics.
 
 - **Dataset home page (downloads, citation, every published copy):** https://sohomap.cc/open-data
+- **Permanent DOI (Zenodo):** https://doi.org/10.5281/zenodo.25149726
 - **Interactive Map:** https://sohomap.cc
 - **3-Tap Multi-City Trip & Nearby Luxury Stay Planner:** https://sohomap.cc/planner
 - **Interactive Membership Cost Calculator (Local vs Every House & Under 27):** https://sohomap.cc/membership-cost-calculator
