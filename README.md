@@ -67,6 +67,16 @@ go get github.com/founden-bot/soho-houses-locations/sohohouses
 
 `sohohouses.Houses()`, `Search("rooftop pool")`, `Nearest(lat, lng, n)`, `CityPlans()`, `Arrivals()` and `Itineraries()`.
 
+## Ruby gem (`soho_houses`)
+
+The same data for Ruby ([RubyGems](https://rubygems.org/gems/soho_houses)):
+
+```sh
+gem install soho_houses
+```
+
+`SohoHouses.houses`, `search("rooftop pool")`, `nearest(lat, lng, n)`, `city_plans`, `arrivals` and `itineraries`.
+
 ## 2027 City Luxury Stay & Transfer Guides
 
 - [Best Luxury Hotels Walking Distance to Soho House London (2027)](https://sohomap.cc/blog/best-luxury-hotels-walking-distance-to-soho-house-london-2027)
