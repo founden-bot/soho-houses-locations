@@ -57,6 +57,16 @@ Tools:
 
 It speaks MCP 2026-07-28 (`server/discover`) and the earlier `initialize` versions back to 2024-11-05. Node 18 or later, or Python 3.9 or later.
 
+## Go package (`sohohouses/`)
+
+The same data as a Go module with the files bundled in, so it works offline ([pkg.go.dev](https://pkg.go.dev/github.com/founden-bot/soho-houses-locations/sohohouses)):
+
+```sh
+go get github.com/founden-bot/soho-houses-locations/sohohouses
+```
+
+`sohohouses.Houses()`, `Search("rooftop pool")`, `Nearest(lat, lng, n)`, `CityPlans()`, `Arrivals()` and `Itineraries()`.
+
 ## 2027 City Luxury Stay & Transfer Guides
 
 - [Best Luxury Hotels Walking Distance to Soho House London (2027)](https://sohomap.cc/blog/best-luxury-hotels-walking-distance-to-soho-house-london-2027)
