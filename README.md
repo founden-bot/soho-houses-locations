@@ -4,6 +4,10 @@ An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House 
 
 - **Dataset home page (downloads, citation, every published copy):** https://sohomap.cc/open-data
 - **2027 City Guides (20 flagship Soho House cities):** https://sohomap.cc/city-guides
+- **Q1 2027 Winter & Spring City Breaks (8 flagship cities, 6 holiday windows, SVG walking maps):** https://sohomap.cc/winter-spring-2027 (API: https://sohomap.cc/api/v1/city-breaks-2027)
+- **Non-Member Pool, Spa & Rooftop Day Passes (24 cities):** https://sohomap.cc/day-passes
+- **Soho House Application Bio Checker & Review Tool:** https://sohomap.cc/soho-house-application
+- **Specialty Stay Directories:** [Monthly Stays](https://sohomap.cc/monthly-stays) | [Group Houses (8-16 guests)](https://sohomap.cc/group-houses) | [Places Like Soho Farmhouse](https://sohomap.cc/places-like-soho-farmhouse)
 - **Visual Neighborhood Cards & Media RSS 2.0 Feed:** https://sohomap.cc/neighborhood-cards (RSS: https://sohomap.cc/neighborhood-cards/feed.xml)
 - **Public REST JSON API (OpenAPI 3.1):** https://sohomap.cc/api/v1/openapi.json (`/api/v1/cities`, `/api/v1/cities/{slug}`, `/api/v1/houses`, `/api/v1/houses/{slug}`)
 - **Live MCP Server (JSON-RPC 2.0 Streamable HTTP):** https://sohomap.cc/api/mcp (Official MCP Registry ID: `cc.sohomap/soho-houses-map`, discovery at `https://sohomap.cc/.well-known/mcp.json`)
@@ -48,6 +52,7 @@ All endpoints return clean, citation-ready JSON with canonical `sohomap.cc` URLs
 
 Connect any MCP-compatible AI assistant to `https://sohomap.cc/api/mcp` (Streamable HTTP JSON-RPC 2.0) to call:
 - `get_city_guide_2027` (full structured 2027 city guide, neighborhoods, non-member stays, and visual card links)
+- `get_q1_2027_city_breaks` (Q1 2027 winter/spring city-break windows, walking-distance boutique hotels, and local day passes)
 - `search_soho_houses`
 - `get_house_details`
 - `plan_soho_house_trip`
