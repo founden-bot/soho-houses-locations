@@ -3,6 +3,7 @@
 An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House clubs worldwide** (open and 2027-2028 announced openings), bedroom access rules, 2026-2027 membership pricing, walking-distance luxury hotels for non-members and overflow travelers, 20 structured 2027 city guides, visual neighborhood cards, and a public CORS-enabled REST JSON API and MCP server.
 
 - **Dataset home page (downloads, citation, every published copy):** https://sohomap.cc/open-data
+- **2027 Global Cultural, Fashion, Art & F1 Events Calendar (34 peak weeks, iCal `.ics` feed, pre-dated non-member stays):** https://sohomap.cc/events-2027 (iCal: https://sohomap.cc/events-2027/calendar.ics | API: https://sohomap.cc/api/v1/events-2027 | CSV: `events-2027.csv` | Markdown: `docs/events-2027.md`)
 - **2027 City Guides (20 flagship Soho House cities):** https://sohomap.cc/city-guides
 - **Q1 2027 Winter & Spring City Breaks (8 flagship cities, 6 holiday windows, SVG walking maps):** https://sohomap.cc/winter-spring-2027 (API: https://sohomap.cc/api/v1/city-breaks-2027)
 - **Non-Member Pool, Spa & Rooftop Day Passes (24 cities):** https://sohomap.cc/day-passes
