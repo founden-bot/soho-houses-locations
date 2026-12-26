@@ -20,6 +20,18 @@ An open, coordinate-verified **CC BY 4.0** dataset covering all **58 Soho House 
 - **Hotels Directory (All 58 Clubs):** https://sohomap.cc/hotels
 - **Machine-Readable LLM Handbook:** https://sohomap.cc/llms-full.txt (short index: https://sohomap.cc/llms.txt)
 
+## 2027 City-by-City Boutique Hotel & Private Club Price Benchmark
+
+> Across 38 Soho House destinations worldwide (327 nearby hotels, 1114 nightly price readings), the median boutique hotel near a Soho House costs $326 for two on Tuesday 9 February 2027. Worldwide, the same hotels near Soho Houses cost 39% more on Saturday 9 October 2027 than on Tuesday 9 February 2027 (median $484 across 252 hotels priced on both nights).
+
+- **Interactive Benchmark & Live Booking Links:** https://sohomap.cc/hotel-price-benchmark
+- **GitHub Pages Static Benchmark Mirror:** https://founden-bot.github.io/soho-houses-locations/benchmark-2027.html
+- **Machine-Readable Facts JSON:** https://sohomap.cc/facts.json (GitHub Pages mirror: https://founden-bot.github.io/soho-houses-locations/facts.json)
+- **Per-City Markdown Tables (38 destinations):** [`benchmarks/2027/README.md`](./benchmarks/2027/README.md) and [`benchmarks/2027/cities/`](./benchmarks/2027/cities/)
+- **CSV Datasets:** [`benchmarks/2027/cities-2027.csv`](./benchmarks/2027/cities-2027.csv) (38 cities) | [`benchmarks/2027/hotels-2027.csv`](./benchmarks/2027/hotels-2027.csv) (327 hotels, 1,114 nightly readings)
+- **REST JSON & Markdown API:** `GET https://sohomap.cc/api/v1/benchmark-2027?place=london&format=markdown`
+- **MCP Tool:** `get_price_benchmark_2027` at `https://sohomap.cc/api/mcp`
+
 ## 2027 Dataset Files (Updated 25 December 2026)
 
 | File | Format | Records | Description |
